@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "title": "Akheeran Studio | Reusable Interactive Paper Fashion Collection",
+  "artwork_count": 4,
+  "mask_count": 30,
+  "coverage_channel": "RGBA alpha; white RGB where visible. 0 unchanged, 255 fully covered, partial values antialias.",
+  "occlusion": "Visible clothing only. The finish must not invent hidden garment pixels behind hair, arms, ties, shoes, other clothing or outlines.",
+  "verified": "Shared 2048 x 2048 RGBA canvas; artwork gutter transparency; exact full-canvas coordinate registration; no coverage outside artwork alpha; masks may share fractional boundary coverage only, with sum bounded by artwork alpha.",
+  "compositions": [
+    {
+      "composition": "couple",
+      "artwork": "couple/paper_fashion_couple.png",
+      "artwork_sha256": "2836fb6b48b3f7e10d7c8d6cecc0b8dba34d9b62ef2b3819ec6faba0bffd1cdb",
+      "width_px": 2048,
+      "height_px": 2048,
+      "logical_person_order": "Left to right",
+      "figure_count": 2,
+      "native_rgba_outside": "transparent",
+      "visible_artwork_bounds_px_xyxy_exclusive": [
+        413,
+        150,
+        1636,
+        1943
+      ],
+      "visible_height_fraction": 0.875488,
+      "recommended_mobile_or_desktop_framing": "Retain the shared square geometry at a uniform scale.",
+      "mask_count": 5,
+      "mask_folder_base": "couple/",
+      "masks": [
+        {
+          "person": 1,
+          "role": "adult man",
+          "garment": "tie",
+          "mask": "masks/p01_tie.png",
+          "sha256": "1f85c0e324c5ae085f04fffdccb9035f314f2ad28646db8f85c04f18c6a9753e",
+          "bounds_px_xyxy_exclusive": [
+            661,
+            443,
+            723,
+            913
+          ],
+          "coverage_pixels_gt_128": 21433
+        },
+        {
+          "person": 1,
+          "role": "adult man",
+          "garment": "shirt",
+          "mask": "masks/p01_shirt.png",
+          "sha256": "805ba156aac70f353f69ee8baedbb1ecca198cb81072d68284ead0da14f1755e",
+          "bounds_px_xyxy_exclusive": [
+            416,
+            389,
+            940,
+            1073
+          ],
+          "coverage_pixels_gt_128": 29732
+        },
+        {
+          "person": 1,
+          "role": "adult man",
+          "garment": "jacket",
+          "mask": "masks/p01_jacket.png",
+          "sha256": "fd5427aab5e2dfce20e3f86171435d6ee7a7274b4d6180c16ace74d5b4187f96",
+          "bounds_px_xyxy_exclusive": [
+            411,
+            391,
+            945,
+            1090
+          ],
+          "coverage_pixels_gt_128": 235443
+        },
+        {
+          "person": 1,
+          "role": "adult man",
+          "garment": "trousers",
+          "mask": "masks/p01_trousers.png",
+          "sha256": "b19f7f60c4821c97e685485a95ce8b7cd3c3f55bfea38c39385d0871c120092c",
+          "bounds_px_xyxy_exclusive": [
+            492,
+            893,
+            861,
+            1832
+          ],
+          "coverage_pixels_gt_128": 214354
+        },
+        {
+          "person": 2,
+          "role": "adult woman",
+          "garment": "dress",
+          "mask": "masks/p02_dress.png",
+          "sha256": "4797a6acdaa919478f0a18b415ecb4608457fbf6de8f9150020f4c02562616b5",
+          "bounds_px_xyxy_exclusive": [
+            945,
+            525,
+            1638,
+            1905
+          ],
+          "coverage_pixels_gt_128": 613606
+        }
+      ]
+    },
+    {
+      "composition": "family",
+      "artwork": "family/paper_fashion_family.png",
+      "artwork_sha256": "93eba6a76ef6b348ef24c0f59cc3f786f357a514782d50736e26c6d036a5ee41",
+      "width_px": 2048,
+      "height_px": 2048,
+      "logical_person_order": "Left to right",
+      "figure_count": 4,
+      "native_rgba_outside": "transparent",
+      "visible_artwork_bounds_px_xyxy_exclusive": [
+        74,
+        148,
+        1976,
+        1941
+      ],
+      "visible_height_fraction": 0.875488,
+      "recommended_mobile_or_desktop_framing": "Retain the shared square geometry at a uniform scale.",
+      "mask_count": 10,
+      "mask_folder_base": "family/",
+      "masks": [
+        {
+          "person": 1,
+          "role": "father",
+          "garment": "trousers",
+          "mask": "masks/p01_trousers.png",
+          "sha256": "e2c826356d0bee8adf516966b2fe86af2d8d4992756db53fe9856633129f2f33",
+          "bounds_px_xyxy_exclusive": [
+            150,
+            900,
+            511,
+            1835
+          ],
+          "coverage_pixels_gt_128": 215197
+        },
+        {
+          "person": 1,
+          "role": "father",
+          "garment": "jacket",
+          "mask": "masks/p01_jacket.png",
+          "sha256": "0512994d4fc87bb2a0f8fe7c65b19b699624f7ba6a9bfa8e72b8e85cfe055a73",
+          "bounds_px_xyxy_exclusive": [
+            72,
+            407,
+            576,
+            1089
+          ],
+          "coverage_pixels_gt_128": 224561
+        },
+        {
+          "person": 1,
+          "role": "father",
+          "garment": "shirt",
+          "mask": "masks/p01_shirt.png",
+          "sha256": "1e912b025e22ebfb92d7c81f77571938906043b2328cf2bc1991c32ec10ba26a",
+          "bounds_px_xyxy_exclusive": [
+            89,
+            407,
+            564,
+            1077
+          ],
+          "coverage_pixels_gt_128": 26062
+        },
+        {
+          "person": 1,
+          "role": "father",
+          "garment": "tie",
+          "mask": "masks/p01_tie.png",
+          "sha256": "01bb0f2a985dc398b57440c973e6b37146aff2de351adb4c65e88f0a35a670e1",
+          "bounds_px_xyxy_exclusive": [
+            309,
+            452,
+            371,
+            912
+          ],
+          "coverage_pixels_gt_128": 22234
+        },
+        {
+          "person": 2,
+          "role": "mother",
+          "garment": "dress",
+          "mask": "masks/p02_dress.png",
+          "sha256": "3cec61be7c34216a514b0f9fc3b66652d5c538ab4b6887ae24dfdebade3cf513",
+          "bounds_px_xyxy_exclusive": [
+            502,
+            536,
+            1141,
+            1901
+          ],
+          "coverage_pixels_gt_128": 581818
+        },
+        {
+          "person": 3,
+          "role": "boy",
+          "garment": "trousers",
+          "mask": "masks/p03_trousers.png",
+          "sha256": "f1e330daaca5e83d0be54e6861a4df814f84f42edb1539363fded46ebbd7639f",
+          "bounds_px_xyxy_exclusive": [
+            1145,
+            1130,
+            1419,
+            1835
+          ],
+          "coverage_pixels_gt_128": 131475
+        },
+        {
+          "person": 3,
+          "role": "boy",
+          "garment": "jacket",
+          "mask": "masks/p03_jacket.png",
+          "sha256": "3a29772a3bda11169c4729d9a267f18788e383820b6f08e62b91adce95616cc6",
+          "bounds_px_xyxy_exclusive": [
+            1082,
+            665,
+            1469,
+            1204
+          ],
+          "coverage_pixels_gt_128": 158081
+        },
+        {
+          "person": 3,
+          "role": "boy",
+          "garment": "shirt",
+          "mask": "masks/p03_shirt.png",
+          "sha256": "6ecb891a8c8af1ce90be874f3f61fc226cf016892b074eca9be40c3daf467698",
+          "bounds_px_xyxy_exclusive": [
+            1094,
+            665,
+            1455,
+            1197
+          ],
+          "coverage_pixels_gt_128": 12009
+        },
+        {
+          "person": 3,
+          "role": "boy",
+          "garment": "tie",
+          "mask": "masks/p03_tie.png",
+          "sha256": "b8deac4f67c5c1166e4e825234070ec619701fb4a7ccc4c594264d8c1c41c5e4",
+          "bounds_px_xyxy_exclusive": [
+            1253,
+            700,
+            1300,
+            908
+          ],
+          "coverage_pixels_gt_128": 6926
+        },
+        {
+          "person": 4,
+          "role": "girl",
+          "garment": "dress",
+          "mask": "masks/p04_dress.png",
+          "sha256": "5e03d206b95d0efd48ded47909725fc1d0dcce18e1eed7f8fbc87da74d605556",
+          "bounds_px_xyxy_exclusive": [
+            1482,
+            727,
+            1977,
+            1830
+          ],
+          "coverage_pixels_gt_128": 389815
+        }
+      ]
+    },
+    {
+      "composition": "ladies",
+      "artwork": "ladies/paper_fashion_ladies.png",
+      "artwork_sha256": "515e4db61b8eea566477e500be36cdfcb8daa74d2f9bf83ace0ea37e6b3c2a58",
+      "width_px": 2048,
+      "height_px": 2048,
+      "logical_person_order": "Left to right",
+      "figure_count": 3,
+      "native_rgba_outside": "transparent",
+      "visible_artwork_bounds_px_xyxy_exclusive": [
+        194,
+        149,
+        1853,
+        1942
+      ],
+      "visible_height_fraction": 0.875488,
+      "recommended_mobile_or_desktop_framing": "Retain the shared square geometry at a uniform scale.",
+      "mask_count": 3,
+      "mask_folder_base": "ladies/",
+      "masks": [
+        {
+          "person": 1,
+          "role": "adult_woman",
+          "garment": "dress",
+          "mask": "masks/p01_dress.png",
+          "sha256": "dad2557b40e38d80d798f97f2f8e351d4f44e0b15a9cfc55bf14a39f8a67bc49",
+          "bounds_px_xyxy_exclusive": [
+            193,
+            462,
+            762,
+            1877
+          ],
+          "coverage_pixels_gt_128": 596228
+        },
+        {
+          "person": 2,
+          "role": "adult_woman",
+          "garment": "dress",
+          "mask": "masks/p02_dress.png",
+          "sha256": "18c8a3e070d15095aaa3597c579377284834afecc1893717f4dd0ed161c29028",
+          "bounds_px_xyxy_exclusive": [
+            770,
+            450,
+            1422,
+            1873
+          ],
+          "coverage_pixels_gt_128": 568271
+        },
+        {
+          "person": 3,
+          "role": "adult_woman",
+          "garment": "dress",
+          "mask": "masks/p03_dress.png",
+          "sha256": "08d55789e73c973638f14570ae402e293ea3dabd12e99ca176fdf6373a929bcb",
+          "bounds_px_xyxy_exclusive": [
+            1420,
+            449,
+            1855,
+            1880
+          ],
+          "coverage_pixels_gt_128": 418430
+        }
+      ]
+    },
+    {
+      "composition": "gentlemen",
+      "artwork": "gentlemen/paper_fashion_gentlemen.png",
+      "artwork_sha256": "66e856816efee6523542157ddb51da0813da3ae478ca3ace5f895c4c3a1fd0bc",
+      "width_px": 2048,
+      "height_px": 2048,
+      "logical_person_order": "Left to right",
+      "figure_count": 3,
+      "native_rgba_outside": "transparent",
+      "visible_artwork_bounds_px_xyxy_exclusive": [
+        205,
+        152,
+        1844,
+        1943
+      ],
+      "visible_height_fraction": 0.874512,
+      "recommended_mobile_or_desktop_framing": "Retain the shared square geometry at a uniform scale.",
+      "mask_count": 12,
+      "mask_folder_base": "gentlemen/",
+      "masks": [
+        {
+          "person": 1,
+          "role": "Gentleman, left",
+          "garment": "tie",
+          "mask": "masks/p01_tie.png",
+          "sha256": "bca2842a07fd3f43c27b46da262378539ed9416aff021cbbe4ce578dbfb14e8b",
+          "bounds_px_xyxy_exclusive": [
+            440,
+            463,
+            513,
+            939
+          ],
+          "coverage_pixels_gt_128": 21816
+        },
+        {
+          "person": 1,
+          "role": "Gentleman, left",
+          "garment": "shirt",
+          "mask": "masks/p01_shirt.png",
+          "sha256": "144eb8efd7af45c5da155309a9ae449f6a87d68f31008cec98ef55c66da02a6f",
+          "bounds_px_xyxy_exclusive": [
+            207,
+            406,
+            714,
+            1081
+          ],
+          "coverage_pixels_gt_128": 24388
+        },
+        {
+          "person": 1,
+          "role": "Gentleman, left",
+          "garment": "trousers",
+          "mask": "masks/p01_trousers.png",
+          "sha256": "e619cfaf50c5a1c3e57913313962db4f11ac0135067334bcb5f3604f375ae06e",
+          "bounds_px_xyxy_exclusive": [
+            249,
+            908,
+            683,
+            1839
+          ],
+          "coverage_pixels_gt_128": 210118
+        },
+        {
+          "person": 1,
+          "role": "Gentleman, left",
+          "garment": "jacket",
+          "mask": "masks/p01_jacket.png",
+          "sha256": "8a101b5dbdebd65450170d12a53961b3086aa79329eb41d02da6aef08725a19b",
+          "bounds_px_xyxy_exclusive": [
+            204,
+            405,
+            726,
+            1108
+          ],
+          "coverage_pixels_gt_128": 239095
+        },
+        {
+          "person": 2,
+          "role": "Gentleman, center",
+          "garment": "tie",
+          "mask": "masks/p02_tie.png",
+          "sha256": "0a94d4e267ef6902177fd5d69680702e9b2b9ac66f903e8da4589c93225a658b",
+          "bounds_px_xyxy_exclusive": [
+            994,
+            451,
+            1060,
+            931
+          ],
+          "coverage_pixels_gt_128": 21099
+        },
+        {
+          "person": 2,
+          "role": "Gentleman, center",
+          "garment": "shirt",
+          "mask": "masks/p02_shirt.png",
+          "sha256": "5f13aa2ea123a2b386e2e355c1f0d90f0aea95851c07b4eea2bd1c34cf28c499",
+          "bounds_px_xyxy_exclusive": [
+            765,
+            394,
+            1278,
+            1081
+          ],
+          "coverage_pixels_gt_128": 19646
+        },
+        {
+          "person": 2,
+          "role": "Gentleman, center",
+          "garment": "trousers",
+          "mask": "masks/p02_trousers.png",
+          "sha256": "c614badd9605a89dbe73c2d3b7f264ee68429f3bc20701053a96bc83439034dd",
+          "bounds_px_xyxy_exclusive": [
+            837,
+            901,
+            1235,
+            1838
+          ],
+          "coverage_pixels_gt_128": 210832
+        },
+        {
+          "person": 2,
+          "role": "Gentleman, center",
+          "garment": "jacket",
+          "mask": "masks/p02_jacket.png",
+          "sha256": "ae8055f233ddbe9576137cd31a00d7f641f3c4e6b099e6aa6b8ec65029f2bad0",
+          "bounds_px_xyxy_exclusive": [
+            759,
+            393,
+            1283,
+            1107
+          ],
+          "coverage_pixels_gt_128": 252098
+        },
+        {
+          "person": 3,
+          "role": "Gentleman, right",
+          "garment": "tie",
+          "mask": "masks/p03_tie.png",
+          "sha256": "eafe13b158eaa0d983d1f0e3cce28a0d936b1edcb6873b877ae49d1fbd10b275",
+          "bounds_px_xyxy_exclusive": [
+            1549,
+            468,
+            1616,
+            948
+          ],
+          "coverage_pixels_gt_128": 21064
+        },
+        {
+          "person": 3,
+          "role": "Gentleman, right",
+          "garment": "shirt",
+          "mask": "masks/p03_shirt.png",
+          "sha256": "37be9c73180e98b2f6831fe7b4a4e6f5c18e03d2635dfabb21d660de3d228b00",
+          "bounds_px_xyxy_exclusive": [
+            1327,
+            414,
+            1840,
+            1081
+          ],
+          "coverage_pixels_gt_128": 20818
+        },
+        {
+          "person": 3,
+          "role": "Gentleman, right",
+          "garment": "trousers",
+          "mask": "masks/p03_trousers.png",
+          "sha256": "c344ae3d25c2525eaf212983096b92dabd1de15da0c6f879647b8370749c24bd",
+          "bounds_px_xyxy_exclusive": [
+            1404,
+            923,
+            1774,
+            1839
+          ],
+          "coverage_pixels_gt_128": 205989
+        },
+        {
+          "person": 3,
+          "role": "Gentleman, right",
+          "garment": "jacket",
+          "mask": "masks/p03_jacket.png",
+          "sha256": "97b23a443ad85ad21eb5ccf2cf422e3eb24c2b9b4c6496d7f3db11c1b77bca68",
+          "bounds_px_xyxy_exclusive": [
+            1322,
+            413,
+            1846,
+            1118
+          ],
+          "coverage_pixels_gt_128": 250052
+        }
+      ]
+    }
+  ]
+}

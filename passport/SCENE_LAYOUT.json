@@ -1,0 +1,2538 @@
+{
+  "template": "passport",
+  "title": "Passport to Forever",
+  "coordinate_system": "x,y in top-left-origin 0..1 coordinates; retain source aspect ratio. Rectangles are x,y,width,height. Scene coordinates and asset-local coordinates are distinct.",
+  "backdrop_portrait_reference": [
+    1080,
+    1920
+  ],
+  "recommended_layer_order": {
+    "opening": [
+      {
+        "id": "P01",
+        "z": 0,
+        "file": "assets/opening_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P11",
+        "z": 0,
+        "file": "assets/passport_main_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P02",
+        "z": 10,
+        "file": "assets/suitcase_closed.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P03",
+        "z": 10,
+        "file": "assets/suitcase_open_empty.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P04",
+        "z": 10,
+        "file": "assets/suitcase_open_passport.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P05",
+        "z": 10,
+        "file": "assets/suitcase_lock_closed.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P06",
+        "z": 10,
+        "file": "assets/suitcase_lock_open.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P07",
+        "z": 10,
+        "file": "assets/passport_closed.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P08",
+        "z": 10,
+        "file": "assets/passport_open.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P09",
+        "z": 10,
+        "file": "assets/passport_page_left.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "P10",
+        "z": 10,
+        "file": "assets/passport_page_right.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      }
+    ],
+    "countdown": [
+      {
+        "id": "P12",
+        "z": 10,
+        "file": "assets/countdown_departure_board.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P13",
+        "z": 10,
+        "file": "assets/countdown_flip_tile.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P14",
+        "z": 10,
+        "file": "assets/boarding_pass_blank.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      }
+    ],
+    "story": [
+      {
+        "id": "P15",
+        "z": 0,
+        "file": "assets/story_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P19",
+        "z": 10,
+        "file": "assets/luggage_tag.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P21",
+        "z": 10,
+        "file": "assets/postal_stamp.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P16",
+        "z": 30,
+        "file": "assets/postcard_portrait_frame.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      },
+      {
+        "id": "P17",
+        "z": 30,
+        "file": "assets/postcard_landscape_frame.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      },
+      {
+        "id": "P18",
+        "z": 30,
+        "file": "assets/postcard_square_frame.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      },
+      {
+        "id": "P20",
+        "z": 30,
+        "file": "assets/postage_stamp_frame.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "id": "P22",
+        "z": 0,
+        "file": "assets/schedule_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P23",
+        "z": 10,
+        "file": "assets/schedule_airplane.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P24",
+        "z": 10,
+        "file": "assets/schedule_icon_camera.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "P25",
+        "z": 10,
+        "file": "assets/schedule_icon_car.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "P26",
+        "z": 10,
+        "file": "assets/schedule_icon_rings.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "P27",
+        "z": 10,
+        "file": "assets/schedule_icon_dinner.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "P28",
+        "z": 10,
+        "file": "assets/schedule_icon_cake.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "P29",
+        "z": 10,
+        "file": "assets/schedule_icon_music.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      }
+    ],
+    "fashion": [
+      {
+        "id": "P30",
+        "z": 0,
+        "file": "assets/fashion_travel_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P31",
+        "z": 10,
+        "file": "assets/fashion_display_platform.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.76
+          ],
+          "anchor_on_asset": [
+            0.5,
+            0.4
+          ]
+        }
+      },
+      {
+        "id": "P32",
+        "z": 10,
+        "file": "assets/fabric_travel_clip.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P33",
+        "z": 10,
+        "file": "assets/fabric_neutral_linen.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P34",
+        "z": 10,
+        "file": "assets/fabric_neutral_satin.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    ],
+    "venue": [
+      {
+        "id": "P35",
+        "z": 0,
+        "file": "assets/venue_travel_map.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      },
+      {
+        "id": "P36",
+        "z": 10,
+        "file": "assets/venue_destination_building.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      },
+      {
+        "id": "P38",
+        "z": 12,
+        "file": "assets/venue_compass.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P37",
+        "z": 20,
+        "file": "assets/venue_gold_pin.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      }
+    ],
+    "rsvp": [
+      {
+        "id": "P39",
+        "z": 0,
+        "file": "assets/rsvp_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P40",
+        "z": 10,
+        "file": "assets/rsvp_accept_boardingpass.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.75,
+          "suggested_center": [
+            0.5,
+            0.45
+          ]
+        }
+      },
+      {
+        "id": "P41",
+        "z": 10,
+        "file": "assets/rsvp_decline_boardingpass.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.75,
+          "suggested_center": [
+            0.5,
+            0.61
+          ]
+        }
+      },
+      {
+        "id": "P42",
+        "z": 10,
+        "file": "assets/rsvp_ticket_wallet_back.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P45",
+        "z": 10,
+        "file": "assets/rsvp_confirmation_stamp.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P46",
+        "z": 10,
+        "file": "assets/travel_confetti.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P44",
+        "z": 20,
+        "file": "assets/rsvp_vip_boardingpass.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "P43",
+        "z": 30,
+        "file": "assets/rsvp_ticket_wallet_front.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "P47",
+        "z": 0,
+        "file": "assets/video_suitcase_start.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P48",
+        "z": 0,
+        "file": "assets/video_suitcase_end.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P49",
+        "z": 0,
+        "file": "assets/video_passport_start.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "P50",
+        "z": 0,
+        "file": "assets/video_passport_end.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    ]
+  },
+  "state_machines": {
+    "opening": {
+      "states": [
+        "P02",
+        "P03",
+        "P04",
+        "P07",
+        "P08"
+      ],
+      "live_type_over": "P11",
+      "reusable_passport_pages": [
+        "P09",
+        "P10"
+      ]
+    },
+    "countdown": {
+      "housing": "P12",
+      "tile": "P13",
+      "slots": 4
+    },
+    "story": {
+      "photo_layer_z": 20,
+      "cutout_layer_z": 30
+    },
+    "schedule": {
+      "marker": "P23"
+    },
+    "fashion": {
+      "platform": "P31"
+    },
+    "venue": {
+      "layers": [
+        "P35",
+        "P36",
+        "P37"
+      ]
+    },
+    "rsvp": {
+      "reveal_layers": [
+        "P42",
+        "P44",
+        "P43"
+      ]
+    }
+  },
+  "video_reference_pairs": [
+    {
+      "pair": "suitcase",
+      "start": "P47",
+      "end": "P48",
+      "static_start": "P02",
+      "static_end": "P04",
+      "origin": "suitcase hinge midpoint",
+      "notes": "Overhead, base and camera locked; passport remains in lower compartment.",
+      "start_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 0,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_suitcase_start.png",
+        "static_asset": "suitcase_closed.png"
+      },
+      "end_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 0,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_suitcase_end.png",
+        "static_asset": "suitcase_open_passport.png"
+      }
+    },
+    {
+      "pair": "passport",
+      "start": "P49",
+      "end": "P50",
+      "static_start": "P07",
+      "static_end": "P08",
+      "origin": "book spine midpoint",
+      "notes": "Overhead, pivot at binding, pages expand at constant physical scale.",
+      "start_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 0,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_passport_start.png",
+        "static_asset": "passport_closed.png"
+      },
+      "end_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 0,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_passport_end.png",
+        "static_asset": "passport_open.png"
+      }
+    }
+  ],
+  "recorded_alignment": {
+    "Opening registration QA.json": {
+      "P02": {
+        "filename": "suitcase_closed.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Single isolated high-end product photograph of a genuinely handcrafted vintage luxury deep slate blue leather suitcase (#244C60) seen from EXACTLY DIRECTLY overhead, straight parallel sides, extremely realistic blue pebbled grain, refined saddle stitching, two symmetrical antique champagne-gold latches on bottom front edge and a folded dark blue leather carrying handle at center bottom edge. Horizontal orientation, clean gently rounded rectangular box, understated design, no clutter, no labels or logo. Lid CLOSED. Subtle diffuse directional light from upper left, no exterior drop shadow. On true alpha transparent background. Place it horizontally centered with safe margin all around, bold 3:2 product silhouette. This exact product will be matched with an open state for an interactive wedding invitation. No floor, table or backdrop.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          193,
+          918,
+          1854,
+          1939
+        ],
+        "registration": {
+          "pair_canvas_px": [
+            2048,
+            2048
+          ],
+          "common_front_handle_anchor_normalized": [
+            0.5,
+            0.9482421875
+          ],
+          "stage_x_y_px": [
+            190,
+            915
+          ],
+          "case_opaque_width_px_approx": 1660
+        }
+      },
+      "P03": {
+        "filename": "suitcase_open_empty.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Edit the reference suitcase into its fully open state ONLY. Exact same vintage #244C60 blue pebbled leather rectangular suitcase, same proportions of lower main bin, golden hardware, two brass latches on front edge and folded matching blue handle at center front. Perfectly fixed directly overhead orthographic product camera looking downward, front edge/handle at bottom. Lid rotates about rear hinge and is FULLY FLAT OPEN to the north/up, with BOTH inside sections visible from above, lined with realistically folded luxurious warm ivory fabric, empty interior, no pockets or objects required, slightly shaded authentic material depth. Open and closed state share identical lower half dimensions and physical object. Use extra space above for open lid, preserving scale, don't crop any part. Square composition to fit the opened object. Isolate true alpha outside everywhere, no shadows outside suitcase, no background, no text or logo.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          195,
+          109,
+          1854,
+          1939
+        ],
+        "registration": {
+          "pair_canvas_px": [
+            2048,
+            2048
+          ],
+          "common_front_handle_anchor_normalized": [
+            0.5,
+            0.9482421875
+          ],
+          "static_hardware_identical_below_px": 1754
+        },
+        "continuity_note": "Lower front leather chassis, handle and latch receivers are exact common stationary pixels below y=1754 on the 2048x2048 stage."
+      },
+      "P07": {
+        "filename": "passport_closed.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Single genuine photographed bespoke unbranded wedding travel pass booklet, closed deep slate travel blue (#244C60) fine pebble grain softcover leather, portrait orientation 5:7; direct overhead no tilt; subtle thin hot-stamped antique-gold rectangular double hairline border with discreet rounded corners on front leather, fine natural rounding of square corners, OPTIONAL narrow warm ivory page edges visible only at right; perfectly blank open center, absolutely no lettering, no logo, no national symbol, no icon. Upper left soft studio light. Real exclusive handmade object, tactile pebbled blue leather. Transparent alpha alone, no shadow outside. One individual artwork only.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          1026,
+          435,
+          1878,
+          1636
+        ],
+        "registration": {
+          "pair_canvas_px": [
+            2048,
+            2048
+          ],
+          "shared_spine_x_normalized": 0.5,
+          "book_bottom_y_normalized": 0.7998046875,
+          "stage_x_y_px": [
+            1024,
+            433
+          ],
+          "object_height_px_approx": 1200
+        },
+        "text_safe_rects_normalized_xyxy": {
+          "blank_cover": [
+            0.57,
+            0.29,
+            0.86,
+            0.71
+          ]
+        }
+      },
+      "P12": {
+        "filename": "countdown_departure_board.png",
+        "size_px": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "prompt": "One genuine photographed realistic vintage airport mechanical departure-board housing, antique bronze metal edge and deep slate travel blue #244C60 matte textured casing, luxury tiny custom fabrication for destination wedding. Perfectly front-on, wide horizontal banner about 4.5:1 aspect. Exactly FOUR equal large empty oblong bays SIDE BY SIDE in ONE single row. Camera symmetric, flat and precision aligned. The four separate display areas have blank warm ivory lightly textured panels to hold dynamically inserted wedding countdown numerals. Nothing on panels: no lettering, numbers, clocks, symbols, logos or words. Subtle inset antique gold trim and minimalist craftsmanship. Isolated true transparent alpha outside environment, no external shadow, no illustrative vector look; realistic weighted casing and material surfaces.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          14,
+          14,
+          2158,
+          710
+        ],
+        "text_safe_rects_normalized_xyxy": {
+          "day_display": [
+            0.049,
+            0.248,
+            0.25,
+            0.76
+          ],
+          "hour_display": [
+            0.287,
+            0.248,
+            0.482,
+            0.76
+          ],
+          "minute_display": [
+            0.518,
+            0.248,
+            0.715,
+            0.76
+          ],
+          "second_display": [
+            0.75,
+            0.248,
+            0.947,
+            0.76
+          ]
+        }
+      },
+      "P01": {
+        "filename": "opening_bg.jpg",
+        "size_px": [
+          1080,
+          1920
+        ],
+        "mode": "RGB",
+        "prompt": "One direct overhead premium wedding stationery travel desktop background photograph, tall 9:16 vertical framing. Antique warm ivory matte desk of textured cotton paper, soft real paper fine fiber and barely perceptible creases near outer edges, upper-left soft natural light, gentle warmth no gradient banding. Quiet empty blank center and top so blue vintage luggage and dynamic wedding wording can sit over it. No objects at all, no vignette darkening, no text, no logos, no hand no CGI. Full canvas physical photograph; #F2E6D3 soft warmth.",
+        "visually_reviewed": true,
+        "text_safe_rects_normalized_xyxy": {
+          "opening_title": [
+            0.1,
+            0.07,
+            0.9,
+            0.28
+          ]
+        }
+      },
+      "P05": {
+        "filename": "suitcase_lock_closed.png",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "prompt": "One isolated macro product photo of a vintage suitcase hinged draw latch (NOT a separate padlock). Use the exact champagne brass latch seen on the reference suitcase, cutout only, no blue leather behind it. Closed: upper domed oval horizontal base with two tiny screws, short central bridge and rounded rectangular slightly tapered hinged flip clasp hooked in the down position onto a bottom mounting pad. Symmetric polished muted antique champagne-gold brass with realistic fine hairlines. Directly overhead frontal precision view, upper-left diffuse light, vertical orientation of clasp, consistent mechanism. Empty true transparent PNG canvas around the one object, no external shadows, letters, logos or hands. Square format, hardware occupies the center 70% of canvas.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          103,
+          151,
+          1129,
+          1141
+        ],
+        "matched_reference": "suitcase_lock_open.png",
+        "mounting_plate_screw_centers_normalized": [
+          [
+            0.219,
+            0.312
+          ],
+          [
+            0.774,
+            0.312
+          ]
+        ]
+      },
+      "P04": {
+        "filename": "suitcase_open_passport.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Exact P03 body retained; exact P07 booklet composited at a proportional scale resting flat in case lining.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          195,
+          109,
+          1854,
+          1939
+        ],
+        "matched_references": [
+          "suitcase_open_empty.png",
+          "passport_closed.png"
+        ],
+        "registration": {
+          "pair_canvas_px": [
+            2048,
+            2048
+          ],
+          "common_front_handle_anchor_normalized": [
+            0.5,
+            0.9482421875
+          ],
+          "passport_center_normalized": [
+            0.595703125,
+            0.6796875
+          ]
+        },
+        "continuity_note": "Lower front leather chassis, handle and latch receivers are exact common stationary pixels below y=1754 on the 2048x2048 stage."
+      },
+      "P47": {
+        "filename": "video_suitcase_start.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "prompt": "Derived from exact suitcase_closed.png still on pure #000000; no independent generation to preserve exact last-frame match.",
+        "visually_reviewed": true,
+        "static_reference": "suitcase_closed.png",
+        "matched_pair": "video_suitcase_end.png",
+        "alignment": {
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "stage_transform": "identity; literal compositing on opaque #000000"
+        },
+        "matte_check": "Exact raster composite of referenced transparent static onto #000000; checked by pixel comparison.",
+        "continuity_note": "Lower front leather chassis, handle and latch receivers are exact common stationary pixels below y=1754 on the 2048x2048 stage."
+      },
+      "P48": {
+        "filename": "video_suitcase_end.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "prompt": "Derived from exact suitcase_open_passport.png still on pure #000000; no independent generation to preserve exact last-frame match.",
+        "visually_reviewed": true,
+        "static_reference": "suitcase_open_passport.png",
+        "matched_pair": "video_suitcase_start.png",
+        "alignment": {
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "stage_transform": "identity; literal compositing on opaque #000000"
+        },
+        "matte_check": "Exact raster composite of referenced transparent static onto #000000; checked by pixel comparison.",
+        "continuity_note": "Lower front leather chassis, handle and latch receivers are exact common stationary pixels below y=1754 on the 2048x2048 stage."
+      },
+      "P11": {
+        "filename": "passport_main_bg.jpg",
+        "size_px": [
+          1080,
+          1920
+        ],
+        "mode": "RGB",
+        "prompt": "One tall 9:16 photo of premium wedding paper travel stationery desktop scene photographed strictly overhead. Warm ivory archival cotton-paper background #F2E6D3, deckled texture in soft directional studio daylight from top left; sparse subtle deep slate #244C60 real leather corners/edge folio only outside central 72% to leave clean text area. Embossing only as faint blind hairline detail on edges, no gold glare, quiet tasteful luxury travel desk. Full bleed. No isolated product, objects, envelopes, passports, logos, lines with writing, numbers or text.",
+        "visually_reviewed": true,
+        "text_safe_rects_normalized_xyxy": {
+          "names_and_details": [
+            0.145,
+            0.165,
+            0.856,
+            0.825
+          ]
+        }
+      },
+      "P14": {
+        "filename": "boarding_pass_blank.png",
+        "size_px": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "prompt": "One isolated premium unprinted boarding pass blank made of thick ivory cotton paper and photographed directly overhead. Very long horizontal ratio around 3.8:1, 1 ticket only. Crisp antique gold micro-perforation near far right, natural physical perforations, subtle restrained gold foil perimeter hairline and tasteful carved corners, blank unprinted clear data areas occupying all middle space. No writing, numbers, airline mark, icons, no readable imprint. Warm soft directional natural lighting. True alpha outside no backdrop or surrounding shadow. Physically realistic fine high-end travel stationery.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          27,
+          29,
+          2146,
+          684
+        ],
+        "text_safe_rects_normalized_xyxy": {
+          "main_data": [
+            0.07,
+            0.16,
+            0.775,
+            0.84
+          ],
+          "stub_data": [
+            0.84,
+            0.16,
+            0.943,
+            0.84
+          ]
+        }
+      },
+      "P15": {
+        "filename": "story_bg.jpg",
+        "size_px": [
+          1080,
+          1920
+        ],
+        "mode": "RGB",
+        "prompt": "One full-screen tall 9:16 antique ivory cotton paper background for a premium travel journal, real flat laid paper photographed directly overhead, subtly tactile fiber, light warm patina at the edges, diffused natural light top left, fine pale ivory area in the middle for photo layers, very quiet empty composition. No visible words, ruled lines, objects, border, shadows, deckled transparency, photos or watermarks. Matte grain and fully opaque edge to edge.",
+        "visually_reviewed": true,
+        "text_safe_rects_normalized_xyxy": {
+          "story_text": [
+            0.11,
+            0.11,
+            0.89,
+            0.88
+          ]
+        }
+      },
+      "P19": {
+        "filename": "luggage_tag.png",
+        "size_px": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "prompt": "One premium realistic luxury vintage suitcase luggage tag cutout, deep subdued travel blue #244C60 pebbled leather and antique champagne gold eyelet hardware, vertical orientation, directly overhead camera. Elegant stitched rounded-rectangle body and blank inset warm ivory tag insert sized for custom live text. Leather weave real, hardware restrained, detached from any luggage. One object, no text, no readable emblems, no logos. Soft light upper left. No external shadow, true alpha background.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          216,
+          9,
+          796,
+          1517
+        ],
+        "text_safe_rects_normalized_xyxy": {
+          "tag_label": [
+            0.31,
+            0.49,
+            0.68,
+            0.885
+          ]
+        }
+      },
+      "P21": {
+        "filename": "postal_stamp.png",
+        "size_px": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "prompt": "One ink impression scanned from a genuine antique round travel stamp on alpha, luxury vintage travel invitation. Patinated sage dark blue-green archival ink fine letterpress line weight, two simple imperfect concentric circles with a tiny unlettered compass rose and small bare decorative dots only as geometry inside; no letters, numbers, dates, markings, names, or text. Authentic subtle pigment grain and tasteful restraint. True transparent background and genuine transparent gaps between markings, no paper and no hard backdrop.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          320,
+          71,
+          1216,
+          951
+        ]
+      },
+      "P16": {
+        "filename": "postcard_portrait_frame.png",
+        "size_px": [
+          1536,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "One isolated physical vintage travel postcard portrait-format photo mat, individually photographed directly overhead at exact 90 degree angle. Pure portrait 3:4 warm ivory deckle-edge thick cotton-paper frame with fine antique gold keyline and very subtle quiet deep travel blue (#244C60) inner underprint accents; sophisticated luxury wedding stationery, without fake writing. ACTUAL DIE-CUT OPEN rect photo window centered along each axis, hole is completely see-through genuine alpha, no white fill, photo, glass, insert or backboard. Smooth completely straight inner edge and quiet modest border. True alpha outside as well, no floor or outside shadows. No text, stamps, label, lines of writing or logos.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          59,
+          79,
+          1476,
+          1979
+        ],
+        "aperture_normalized_xyxy": [
+          0.15755208333333334,
+          0.13916015625,
+          0.841796875,
+          0.85693359375
+        ],
+        "aperture_alpha_mean": 0.24227948244423342,
+        "layer_fit": "Place the guest photo behind the complete frame layer, using the normalized aperture rectangle and the frame alpha for final clipping."
+      },
+      "P20": {
+        "filename": "postage_stamp_frame.png",
+        "size_px": [
+          1707,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "One authentic premium antique perforated postage-stamp paper photo frame photographed straight overhead, finely textured ivory high-end cotton-paper, quiet fine blue-gray and muted antique gold perimeter filigree no lettering. Portrait ratio roughly 5:6. Outer paper scalloped clean repeated postage perforations. LARGE completely empty DIE CUT rectangular frame window through paper, shows true alpha in central hole, no backing paper or glass, no photo. True alpha outside. One asset only no shadow outside object and no words, numerals, postage marks, currency or logos.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          71,
+          20,
+          1639,
+          1964
+        ],
+        "aperture_normalized_xyxy": [
+          0.17457527826596367,
+          0.13427734375,
+          0.8230814294083187,
+          0.8330078125
+        ],
+        "aperture_alpha_mean": 0.2655330060670461,
+        "layer_fit": "Place the guest photo behind the complete frame layer, using the normalized aperture rectangle and the frame alpha for final clipping."
+      },
+      "P06": {
+        "filename": "suitcase_lock_open.png",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "prompt": "Image edit: use the exact same antique champagne bronze draw latch physical specimen from the reference. Keep identical camera view, scale and angle, identical positions of oval upper mounting plate and bottom U-shaped receiving catch, exact same screw head positions, material, lighting and background alpha. Change only the position of the hinged center lever: flip the hinged tongue upward to reveal the hook in the open, unlatched position; leave bottom receiving catch visible. The lift should be mechanically realistic and recognizable as the matching open state. One object, overhead, no fingers or tool, no text or logos. Genuine transparent background, no shadow outside, square framing.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          102,
+          22,
+          1130,
+          1143
+        ],
+        "matched_reference": "suitcase_lock_closed.png",
+        "mounting_plate_screw_centers_normalized": [
+          [
+            0.219,
+            0.312
+          ],
+          [
+            0.774,
+            0.312
+          ]
+        ]
+      },
+      "P08": {
+        "filename": "passport_open.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Open the EXACT same blank passport booklet from the photo, showing two beautiful fully blank warm ivory cotton pages, open like a book at 180 degrees, with softly molded thread binding at center crease and the same deep slate-blue pebbled leather cover subtly visible only as tiny perimeter edge behind the pages. Fixed direct overhead camera, exact top-left light, each page the same portrait dimensions as original closed silhouette. Entire spread on transparent alpha no exterior drop shadow. Straight camera, two blank clean center areas for dynamically inserted text. No lines, text, symbols, logos, emblems, writing, stamps, hands, render effect, no additional scene. Natural fine vintage cotton-paper tone and texture. One open booklet only.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          166,
+          434,
+          1883,
+          1635
+        ],
+        "registration": {
+          "pair_canvas_px": [
+            2048,
+            2048
+          ],
+          "shared_spine_x_normalized": 0.5,
+          "book_bottom_y_normalized": 0.7998046875,
+          "stage_x_y_px": [
+            162,
+            431
+          ],
+          "object_height_px_approx": 1200
+        },
+        "text_safe_rects_normalized_xyxy": {
+          "left_page": [
+            0.13,
+            0.28,
+            0.47,
+            0.72
+          ],
+          "right_page": [
+            0.53,
+            0.28,
+            0.87,
+            0.72
+          ]
+        }
+      },
+      "P13": {
+        "filename": "countdown_flip_tile.png",
+        "size_px": [
+          1355,
+          1161
+        ],
+        "mode": "RGBA",
+        "prompt": "One single isolated photographed blank mechanical split-flap tile from an antique departure board, match warm ivory surface and subtle bronze treatment of this exact reference housing. It must be ONE aperture tile only, landscape ratio about 7:6, empty, flat pale warm matte ivory face with single tiny horizontal crease/hinge through midpoint, no numbers, letters, logos, symbols, text or border text. Directly front-facing optical elevation. Repeated tile component, physical finely textured material, cut out on genuine true alpha, no shadow wall or backdrop.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          16,
+          26,
+          1335,
+          1138
+        ],
+        "text_safe_rects_normalized_xyxy": {
+          "tile_face": [
+            0.09,
+            0.11,
+            0.91,
+            0.89
+          ]
+        }
+      },
+      "P49": {
+        "filename": "video_passport_start.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "prompt": "Derived from exact passport_closed.png still on pure #000000; no independent generation to preserve exact last-frame match.",
+        "visually_reviewed": true,
+        "static_reference": "passport_closed.png",
+        "matched_pair": "video_passport_end.png",
+        "alignment": {
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "stage_transform": "identity; literal compositing on opaque #000000"
+        },
+        "matte_check": "Exact raster composite of referenced transparent static onto #000000; checked by pixel comparison."
+      },
+      "P50": {
+        "filename": "video_passport_end.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "prompt": "Derived from exact passport_open.png still on pure #000000; no independent generation to preserve exact last-frame match.",
+        "visually_reviewed": true,
+        "static_reference": "passport_open.png",
+        "matched_pair": "video_passport_start.png",
+        "alignment": {
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "stage_transform": "identity; literal compositing on opaque #000000"
+        },
+        "matte_check": "Exact raster composite of referenced transparent static onto #000000; checked by pixel comparison."
+      },
+      "P17": {
+        "filename": "postcard_landscape_frame.png",
+        "size_px": [
+          2048,
+          1536
+        ],
+        "mode": "RGBA",
+        "prompt": "One isolated physical vintage travel postcard photo mat, exact distressed warm ivory cotton paper and two hairline blue/champagne-gold decorated keylines and quiet deckle edge of reference. Make a new individual wide landscape aspect 4:3 frame, not rotating the portrait artwork. Photographed exactly overhead, orthographic straight alignment. Center must be an actually die-cut rectangular photo opening, genuine alpha in the hole and all the way outside the object. No backdrop, hand, coverboard, filler image, mounting shadow, border lettering, tiny words, writing or numbers. Quiet artisan stationery texture and real paper soft depth only. Entire object visible and within canvas margin.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          51,
+          60,
+          2000,
+          1476
+        ],
+        "aperture_normalized_xyxy": [
+          0.126953125,
+          0.17513020833333334,
+          0.8720703125,
+          0.8287760416666666
+        ],
+        "aperture_alpha_mean": 0.21753543278238932,
+        "layer_fit": "Place the guest photo behind the complete frame layer, using the normalized aperture rectangle and the frame alpha for final clipping."
+      },
+      "P09": {
+        "filename": "passport_page_left.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Extracted visible left ivory paper page from exact P08 spread with leather eliminated via chroma matte, retaining source photography and fold seam.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          180,
+          447,
+          1024,
+          1622
+        ],
+        "same_stage_as": "passport_open.png",
+        "layer_rectangle_px": [
+          0,
+          0,
+          2048,
+          2048
+        ],
+        "match_transform": "identity; both pages are full-stage isolated exports",
+        "text_safe_rects_normalized_xyxy": {
+          "left_page": [
+            0.13,
+            0.28,
+            0.47,
+            0.72
+          ]
+        }
+      },
+      "P10": {
+        "filename": "passport_page_right.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Extracted visible right ivory paper page from exact P08 spread with leather eliminated via chroma matte, retaining source photography and fold seam.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          1024,
+          447,
+          1868,
+          1622
+        ],
+        "same_stage_as": "passport_open.png",
+        "layer_rectangle_px": [
+          0,
+          0,
+          2048,
+          2048
+        ],
+        "match_transform": "identity; both pages are full-stage isolated exports",
+        "text_safe_rects_normalized_xyxy": {
+          "right_page": [
+            0.53,
+            0.28,
+            0.87,
+            0.72
+          ]
+        }
+      },
+      "P18": {
+        "filename": "postcard_square_frame.png",
+        "size_px": [
+          2048,
+          2048
+        ],
+        "mode": "RGBA",
+        "prompt": "Create one square antique ivory postcard mat frame, NOT portrait nor rectangular. The visible paper object itself is a precise 1:1 square, equal outer physical width/height. The actual square die-cut transparent photo aperture inside is also 1:1 and occupies 76% of square edge length. Four sides are all equal. Outer edge deckled cotton with antique gold fine perimeter double stripe and thin travel-blue keyline copied from the source paper. The central square hole must be genuine alpha and the entire area outside paper also alpha, no dropped shadow, no photograph, no filler, no backgrounds, no words or decoration beyond matching lines. Straight overhead. Square 1:1 stationery object, not a rectangular frame merely padded with side margins. The object occupies about 90% of SQUARE canvas equally on all sides. Real premium ivory paper fibers and subtle worn edges.",
+        "visually_reviewed": true,
+        "alpha_minmax": [
+          0,
+          255
+        ],
+        "opaque_bounds_px": [
+          89,
+          89,
+          1958,
+          1957
+        ],
+        "aperture_normalized_xyxy": [
+          0.181640625,
+          0.18212890625,
+          0.8173828125,
+          0.8203125
+        ],
+        "aperture_alpha_mean": 0.19723862748209134,
+        "layer_fit": "Place the guest photo behind the complete frame layer, using the normalized aperture rectangle and the frame alpha for final clipping."
+      }
+    },
+    "Scene registration QA.json": {
+      "collection": "Passport to Forever",
+      "asset_ids_owned": [
+        "P22",
+        "P23",
+        "P24",
+        "P25",
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P30",
+        "P31",
+        "P32",
+        "P33",
+        "P34",
+        "P35",
+        "P36",
+        "P37",
+        "P38",
+        "P39",
+        "P40",
+        "P41",
+        "P42",
+        "P43",
+        "P44"
+      ],
+      "all_files_visual_reviewed": true,
+      "assets": {
+        "P22": {
+          "id": "P22",
+          "filename": "schedule_bg.jpg",
+          "width": 1080,
+          "height": 1920,
+          "mode": "RGB",
+          "alpha_extrema": null,
+          "source_native_dimensions": [
+            941,
+            1672
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": null,
+          "notes": "Quiet cartographic scene, portrait full bleed, no labels.",
+          "full_bleed_9_16": true,
+          "prompt": "vertical 9:16 full-bleed background with breathable pale flat quiet warm ivory #F2E6D3 vintage paper center, subtle cartographic embossed curving coastline and hatch traces confined to extreme margins and corners, warm cream cotton stationery, slight natural fiber and warm studio daylight. Absolutely no typography, map grid coordinates, lines through central space, objects, border, or labels. Entire canvas filled, not object. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. 9:16 upright fitted full bleed.",
+          "text_safe_normalized": {
+            "x": 0.12,
+            "y": 0.1,
+            "w": 0.76,
+            "h": 0.78
+          },
+          "layer": 0,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.5,
+            "width": 1
+          }
+        },
+        "P23": {
+          "id": "P23",
+          "filename": "schedule_airplane.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            114,
+            82,
+            910,
+            942
+          ],
+          "notes": "True orthographic top view, nose up; pivot is center of occupied silhouette.",
+          "alpha_verified": true,
+          "prompt": "one genuine small sculpted antique champagne gold passenger airplane miniature, exact orthographic overhead camera nose pointing directly upward, recognizable sleek civil passenger jet form, two engines under rear-swept wings, realistic brushed and polished metal, gentle bevelled edge, no insignia, no numbers, no detail reading as letters, high-end maker's model, isolated square canvas true PNG transparency all around, no shadow. 1:1. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 4,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.5,
+            "width": 0.13
+          },
+          "pivot_normalized": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "route_orientation": "North is 0°; rotate sprite to match path tangent."
+        },
+        "P24": {
+          "id": "P24",
+          "filename": "schedule_icon_camera.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            82,
+            200,
+            942,
+            824
+          ],
+          "notes": "Icon family reference for gilt illustrated engraving and proportional normalized size.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing an old-fashioned camera with round lens, not a smartphone, symbol only True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.22,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ]
+        },
+        "P25": {
+          "id": "P25",
+          "filename": "schedule_icon_car.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            82,
+            310,
+            942,
+            714
+          ],
+          "notes": "Reference-matched engraved gold family.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing a vintage wedding saloon in side profile, recognizable tire and roofline, no registration plate True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.334,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P24",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ]
+        },
+        "P26": {
+          "id": "P26",
+          "filename": "schedule_icon_rings.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            83,
+            200,
+            941,
+            824
+          ],
+          "notes": "Separate engraved gold asset, individually reviewed, matching camera charm reference.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing two visibly interlocked plain wedding rings, precisely two overlapping circular gold bands True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.448,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P24",
+            "P25",
+            "P27",
+            "P28",
+            "P29"
+          ]
+        },
+        "P27": {
+          "id": "P27",
+          "filename": "schedule_icon_dinner.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            82,
+            182,
+            942,
+            842
+          ],
+          "notes": "Separate engraved gold asset, individually reviewed, matching camera charm reference.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing a high-end cloche serving dome on a small slim platter with little crest handle True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.562,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P24",
+            "P25",
+            "P26",
+            "P28",
+            "P29"
+          ]
+        },
+        "P28": {
+          "id": "P28",
+          "filename": "schedule_icon_cake.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            184,
+            82,
+            840,
+            942
+          ],
+          "notes": "Separate engraved gold asset, individually reviewed, matching camera charm reference.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing a three-tier wedding cake on a narrow cake stand, no letters, candles or extra objects True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.676,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P29"
+          ]
+        },
+        "P29": {
+          "id": "P29",
+          "filename": "schedule_icon_music.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            82,
+            139,
+            942,
+            885
+          ],
+          "notes": "Separate engraved gold asset, individually reviewed, matching camera charm reference.",
+          "alpha_verified": true,
+          "prompt": "one refined antique champagne gold engraved miniature charm showing two beamed eighth notes, clean bold recognizability True PNG alpha, isolated 1:1 composition. Antique #B49B71 restrained champagne gold oxidized warm matte, a uniform flat-engraved tactile metallic icon with consistent .04 width gold strokes and shallow dark grooves. Strong readable silhouette. Photograph straight-on, match the attached camera charm for gold, material, weight, scale and light only, not subject geometry. Design occupies ~70% in center. No backing disks, no rings unless part of requested outline, no shadows, no stage. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.29,
+            "cy": 0.79,
+            "width": 0.105
+          },
+          "match_assets": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ]
+        },
+        "P30": {
+          "id": "P30",
+          "filename": "fashion_travel_bg.jpg",
+          "width": 1080,
+          "height": 1920,
+          "mode": "RGB",
+          "alpha_extrema": null,
+          "source_native_dimensions": [
+            941,
+            1672
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": null,
+          "notes": "First-class ivory scene, open central stage; top panel is etched ornament, not text.",
+          "full_bleed_9_16": true,
+          "prompt": "vertical 9:16 full-bleed high-end first-class travel fashion editorial background, straight-on quiet large empty central zone for overlay figures, old-world train suite or luxury travel display impression, warm ivory walls/materials, very subtle deep travel-blue #244C60 linen or leather side trim only, warm antique brass accent edges, pale ivory central stage with delicate floor horizon near lower fourth, neutral soft natural front light, exact genuine photographed material, no props, no sign, no typography. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. 9:16 upright fitted full bleed.",
+          "layer": 0,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.5,
+            "width": 1
+          },
+          "text_safe_normalized": {
+            "x": 0.13,
+            "y": 0.12,
+            "w": 0.74,
+            "h": 0.18
+          }
+        },
+        "P31": {
+          "id": "P31",
+          "filename": "fashion_display_platform.png",
+          "width": 2172,
+          "height": 724,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            2172,
+            724
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            58,
+            350,
+            2112,
+            585
+          ],
+          "notes": "Place paper cutout sole baseline on the thin top edge around y=.51, depending normalized stage sizing.",
+          "alpha_verified": true,
+          "prompt": "one low, wide rectangular elegant deep travel blue #244C60 handgrained leather display platform with understated fine antique champagne brass welt around base, warm ivory piping and exact photographic materials. Seen nearly straight-on with only a shallow sliver of flat visible platform top, so paper cutouts can stand on it. Left and right ends complete, symmetrical centered, premium portfolio stationery maker quality. Isolated with no exterior shadows or scenes, real alpha only. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 1,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.755,
+            "width": 0.82
+          },
+          "cutout_floor_anchor": {
+            "x": 0.5,
+            "y": 0.493
+          }
+        },
+        "P32": {
+          "id": "P32",
+          "filename": "fabric_travel_clip.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1536,
+            1024
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            131,
+            82,
+            893,
+            942
+          ],
+          "notes": "Use the lower plate as foreground above swatch, overlap fabric by 12% of its height.",
+          "alpha_verified": true,
+          "prompt": "one antique brushed champagne brass garment swatch clip, physical hinged tension clip with very simple arched spring form wrapped around a blank hidden jaw; seen close straight-on, soft natural overhead-left light, compact no protruding decorative objects, identical to authentic travel leather interior hardware. Isolated genuine alpha, no exterior shadows. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 4,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.864,
+            "width": 0.072
+          }
+        },
+        "P33": {
+          "id": "P33",
+          "filename": "fabric_neutral_linen.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            85,
+            82,
+            938,
+            942
+          ],
+          "notes": "Neutral recolorable isolated fabric; no attached clip.",
+          "alpha_verified": true,
+          "prompt": "one small square swatch of neutral ivory heavyweight real linen fabric, authentic fine woven flax fibers, subtly rough cut edges, one gentle soft realistic fold in lower third, straight-on overhead photography, even studio daylight, plain monochromatic pale warm ivory suitable for luminance-preserving recoloring. One swatch only no clip, background or external shadow, genuine alpha exterior. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.39,
+            "cy": 0.915,
+            "width": 0.18
+          },
+          "recolor": "Tint visible garment cloth only, maintain luminance & alpha. This swatch has no baked hardware."
+        },
+        "P34": {
+          "id": "P34",
+          "filename": "fabric_neutral_satin.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            87,
+            82,
+            936,
+            942
+          ],
+          "notes": "Reference-matched presentation to fabric linen; preserve highlights in recolor.",
+          "alpha_verified": true,
+          "prompt": "one small square swatch of neutral ivory heavyweight real satin, silken smooth weave distinct from linen, one elegant diagonal soft realistic fold, straight-on overhead photography, even soft daylight and restrained natural satin highlights, plain monochromatic pale warm ivory suitable for luminance-preserving recoloring. One swatch only no clip, background or external shadow, genuine alpha exterior. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.61,
+            "cy": 0.915,
+            "width": 0.18
+          },
+          "recolor": "Tint visible garment cloth only, maintain luminance & alpha. This swatch has no baked hardware."
+        },
+        "P35": {
+          "id": "P35",
+          "filename": "venue_travel_map.png",
+          "width": 1080,
+          "height": 1920,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1086,
+            1448
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            19,
+            265,
+            1061,
+            1655
+          ],
+          "notes": "Unbranched serpentine traced after canvas registration. Artwork inspected as one layer.",
+          "alpha_verified": true,
+          "prompt": "Single separate high-end watercolor on vintage warm ivory cotton paper decorative map of a romantic Italian Mediterranean destination wedding. Vertical 9:16 high mobile composition. True translucent organic watercolor boundaries to wholly transparent alpha outside entire map; not a flat full rectangle. Travel editorial palette deep muted travel blue #244C60 sea (watered) and shadows, sage #728C86 gardens, antique ivory #F2E6D3 paths, small antique gold #B49B71 details. Refined hand-painted paper with tactile grain and finely painted cypresses, scattered little gardens, subdued watercolor coastline along RIGHT edge, beloved old-world romance. IMPORTANT only one unmistakable, thick, constant warm ivory pedestrian road to animate a map pin: begins near bottom-center x .5 y .90, flows through three calm broad continuous S bends consistently traveling upward toward center x .5 y .33, ends in a blank natural landing. No bridges, junctions, alternate roads, dead ends, or paths crossed by any tree or detail. Leave upper-center region above landing quietly empty, large enough for separate destination building overlay. No buildings at destination, no labels, absolutely no readable text, symbols, arrows, pin, compass, lines, border, labels or numbers. Traditional professional watercolor illustration, elegant textural stationery; no CGI, no vector styling. Organic edges taper to genuine alpha not painted white. Canvas preserves full art and all detailed edge foliage. One image only.",
+          "layer": 0,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.5,
+            "width": 1
+          },
+          "route_file": "VENUE_PATH.json"
+        },
+        "P36": {
+          "id": "P36",
+          "filename": "venue_destination_building.png",
+          "width": 2048,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1774,
+            887
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            19,
+            100,
+            2002,
+            923
+          ],
+          "notes": "Matched the watercolor map style; stairs centered.",
+          "alpha_verified": true,
+          "prompt": "one isolated traditional refined hand-painted watercolor Mediterranean destination wedding villa, muted travel blue #244C60 shutters, pale warm ivory #F2E6D3 aged stone, delicate antique gold clay tile roof, a soft sage accent subtly around doorway if attached, photographically plausible architecture painted in traditional watercolor. Slight elevated frontal perspective, central short stone entry steps ending in straight crisp ground contact, entire villa with broad wings, elegant silhouette; match map's colors and exact watercolor craft. No scenery, landmarks, sky, paper rectangle, shadow, trees outside architectural shape, signage, letters; genuine alpha exterior. Horizontal isolated composition. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 1,
+          "stage_position": {
+            "cx": 0.521,
+            "cy": 0.334,
+            "width": 0.41
+          },
+          "route_file": "VENUE_PATH.json"
+        },
+        "P37": {
+          "id": "P37",
+          "filename": "venue_gold_pin.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1254,
+            1254
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            235,
+            82,
+            788,
+            942
+          ],
+          "notes": "Engraved gold marker, pierced circular opening has true alpha.",
+          "alpha_verified": true,
+          "prompt": "one high-end miniature antique gold #B49B71 solid metal map location pin, elegant legible polished metal physical charm, real beveled details, narrow downward-pointing central tip, round authentic punched central round opening genuine alpha through the object, no excess reflection, no glow, shadow or scene, true alpha isolated on square canvas, front-on. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 3,
+          "stage_position": {
+            "cx": 0.48,
+            "cy": 0.76,
+            "width": 0.073
+          },
+          "route_file": "VENUE_PATH.json"
+        },
+        "P38": {
+          "id": "P38",
+          "filename": "venue_compass.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1263,
+            1246
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            184,
+            82,
+            840,
+            942
+          ],
+          "notes": "Straight overhead compass, dial has ticks and no readable cardinal letters.",
+          "alpha_verified": true,
+          "prompt": "one small authentic old-world polished antique brass circular travel compass, placed straight overhead, cream blank dial, subtle engraved tick marks only and blued metal pointer, NO readable letters including no N S W E, no numbers or labels, no extra objects, no shadow, true alpha transparent exterior. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 2,
+          "stage_position": {
+            "cx": 0.82,
+            "cy": 0.22,
+            "width": 0.107
+          }
+        },
+        "P39": {
+          "id": "P39",
+          "filename": "rsvp_bg.jpg",
+          "width": 1080,
+          "height": 1920,
+          "mode": "RGB",
+          "alpha_extrema": null,
+          "source_native_dimensions": [
+            941,
+            1672
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": null,
+          "notes": "Comfortable warm ivory text-safe 70% interior; deep blue hints only corners.",
+          "full_bleed_9_16": true,
+          "prompt": "vertical 9:16 full-screen luxury ivory travel stationery paper background, quiet smooth warm ivory #F2E6D3 empty central 75% for overlaid text and artwork, subtle warm directional studio lighting and deep travel-blue leather visible only at outermost opposing corners, a refined layered soft material transition around edges. Photo realistic aged warm design, no other props, no buttons, no text, no logos, no numbers. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. 9:16 upright fitted full bleed.",
+          "layer": 0,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.5,
+            "width": 1
+          },
+          "text_safe_normalized": {
+            "x": 0.12,
+            "y": 0.11,
+            "w": 0.76,
+            "h": 0.77
+          }
+        },
+        "P40": {
+          "id": "P40",
+          "filename": "rsvp_accept_boardingpass.png",
+          "width": 2172,
+          "height": 724,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            2172,
+            724
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            49,
+            97,
+            2123,
+            626
+          ],
+          "notes": "Quiet large text-safe center.",
+          "pair_alpha_registration": "identical shared exact same silhouette matte",
+          "before_matching_matte_iou": 0.99201,
+          "text_safe_normalized": {
+            "x": 0.1,
+            "y": 0.27,
+            "w": 0.8,
+            "h": 0.46
+          },
+          "matched_pair": [
+            "P41"
+          ],
+          "alpha_verified": true,
+          "prompt": "one actual blank wide 4:1 horizontal luxury deep travel-blue #244C60 heavy cotton-paper boarding-pass shape, fine antique gold double hairline embossed border, simple symmetrical small ticket notches at ends, compact luxurious handprinted finish, blank unbroken inner center 70% width for text. No airport logo, text, numbers, symbols, readable scrawl, extra objects or ground, true alpha exterior, directly overhead. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 2,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.62,
+            "width": 0.76
+          }
+        },
+        "P41": {
+          "id": "P41",
+          "filename": "rsvp_decline_boardingpass.png",
+          "width": 2172,
+          "height": 724,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            2172,
+            724
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            49,
+            97,
+            2123,
+            626
+          ],
+          "notes": "Matched close reference blue titleless boarding pass, separate material edit.",
+          "pair_alpha_registration": "identical shared exact same silhouette matte",
+          "before_matching_matte_iou": 0.99201,
+          "text_safe_normalized": {
+            "x": 0.1,
+            "y": 0.27,
+            "w": 0.8,
+            "h": 0.46
+          },
+          "matched_pair": [
+            "P40"
+          ],
+          "alpha_verified": true,
+          "prompt": "unmodified same true-alpha ticket composition, exact geometry, scale, perimeter shape, antique gold border unchanged, replace deep travel-blue paper stock only with elegant warm ivory #F2E6D3 for a decline RSVP; retain blank center with no print. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 2,
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.72,
+            "width": 0.76
+          }
+        },
+        "P42": {
+          "id": "P42",
+          "filename": "rsvp_ticket_wallet_back.png",
+          "width": 2048,
+          "height": 1049,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            1752,
+            897
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            38,
+            51,
+            2010,
+            1010
+          ],
+          "notes": "Common parent for the pixel-registered pocket; rendered as the full back of the animation stack.",
+          "alpha_verified": true,
+          "prompt": "one luxury physical open deep travel-blue #244C60 handgrained leather boarding-ticket wallet, straight-on exact overhead flat-lay silhouette, landscape. Blank open wallet has one continuous back panel facing camera with flat interior matching deep blue, a soft antique-gold stitch line close to edge. Lower third consists of a physically connected foreground leather pocket lip, designed to accept a ticket sliding from behind it; visually distinguish connected lip using top horizontal edge with soft small central notch. No card inside, no text or decoration. Keep silhouette symmetrical and easy to split foreground pocket cleanly. True alpha exterior. Premium realistic materials. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 1,
+          "animation_state": "Wallet overlay: mount back and exact pocket in one shared fixed stage; animate pass between.",
+          "related": [
+            "P43",
+            "P44"
+          ],
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.67,
+            "width": 0.84
+          },
+          "verification": "Same wallet image provides exact original grain and seams in the front pocket; composition checked in both card positions."
+        },
+        "P43": {
+          "id": "P43",
+          "filename": "rsvp_ticket_wallet_front.png",
+          "width": 2048,
+          "height": 1049,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_bounds": [
+            38,
+            654,
+            2010,
+            1010
+          ],
+          "visual_review": "Foreground edge traced along actual stitched seam on inspected P42. Exact same RGBA coordinate system.",
+          "derived_from": "P42",
+          "normalized_pocket_edge": [
+            {
+              "x": 0.0,
+              "y": 0.65814
+            },
+            {
+              "x": 0.021429,
+              "y": 0.655814
+            },
+            {
+              "x": 0.027381,
+              "y": 0.637209
+            },
+            {
+              "x": 0.040476,
+              "y": 0.625581
+            },
+            {
+              "x": 0.059524,
+              "y": 0.623256
+            },
+            {
+              "x": 0.416667,
+              "y": 0.623256
+            },
+            {
+              "x": 0.434524,
+              "y": 0.625581
+            },
+            {
+              "x": 0.44881,
+              "y": 0.634884
+            },
+            {
+              "x": 0.461905,
+              "y": 0.653488
+            },
+            {
+              "x": 0.47619,
+              "y": 0.662791
+            },
+            {
+              "x": 0.494048,
+              "y": 0.665116
+            },
+            {
+              "x": 0.517857,
+              "y": 0.662791
+            },
+            {
+              "x": 0.532143,
+              "y": 0.653488
+            },
+            {
+              "x": 0.547619,
+              "y": 0.632558
+            },
+            {
+              "x": 0.563095,
+              "y": 0.623256
+            },
+            {
+              "x": 0.57381,
+              "y": 0.623256
+            },
+            {
+              "x": 0.934524,
+              "y": 0.625581
+            },
+            {
+              "x": 0.957143,
+              "y": 0.625581
+            },
+            {
+              "x": 0.970238,
+              "y": 0.634884
+            },
+            {
+              "x": 0.979762,
+              "y": 0.655814
+            },
+            {
+              "x": 1.0,
+              "y": 0.655814
+            }
+          ],
+          "paired": [
+            "P42",
+            "P44"
+          ],
+          "order": [
+            "P42",
+            "P44",
+            "P43"
+          ],
+          "card_placement": {
+            "width_fraction": 0.78,
+            "center_x": 0.5,
+            "initial_center_y": 0.685,
+            "revealed_center_y": 0.43
+          },
+          "alpha_verified": true,
+          "prompt": null,
+          "layer": 3,
+          "animation_state": "Wallet overlay: mount back and exact pocket in one shared fixed stage; animate pass between.",
+          "related": [
+            "P42",
+            "P44"
+          ],
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.67,
+            "width": 0.84
+          }
+        },
+        "P44": {
+          "id": "P44",
+          "filename": "rsvp_vip_boardingpass.png",
+          "width": 2172,
+          "height": 724,
+          "mode": "RGBA",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "source_native_dimensions": [
+            2172,
+            724
+          ],
+          "visual_review": "inspected separate generated preview",
+          "alpha_bounds": [
+            26,
+            47,
+            2144,
+            678
+          ],
+          "notes": "Blank no text, right perforation; guest content safe in main left body.",
+          "text_safe_normalized": {
+            "x": 0.1,
+            "y": 0.2,
+            "w": 0.6,
+            "h": 0.58
+          },
+          "matched_pair": [
+            "P42",
+            "P43"
+          ],
+          "alpha_verified": true,
+          "prompt": "one blank elegant warm-ivory cotton-paper travel boarding pass with subtle antique-gold fine perforation near right, delicate additional thin gold lines only in outer margins, center spacious enough for guest name, date and confirmation. Photograph straight-on overhead. No text, verification marks or bar codes. Fits cleanly within deep blue leather wallet, wide landscape, true alpha outside. Create ONE independent premium Akheeran Studio digital wedding invitation asset only. No text, typography, watermarks, logos, numerals or marks. Genuine transparency outside all isolated artwork; no opaque surrounds, no checkerboards, no cast shadow or halos. Do not crop subject at edges.",
+          "layer": 2,
+          "animation_state": "Wallet overlay: mount back and exact pocket in one shared fixed stage; animate pass between.",
+          "related": [
+            "P42",
+            "P43"
+          ],
+          "stage_position": {
+            "cx": 0.5,
+            "cy": 0.67,
+            "width": 0.655
+          }
+        }
+      }
+    },
+    "Opening registration LAYOUT_OVERRIDES.json": {
+      "P45": {
+        "visual_inspection": "Pass; isolated fine foil and cotton wafer, no typography, real alpha."
+      },
+      "P46": {
+        "visual_inspection": "Pass; isolated single paper strip with subdued gold foil and ivory reverse, real alpha."
+      }
+    }
+  },
+  "note": "Editorial placements are suggestions unless recorded as measured overlays. Do not position matched states independently while animating."
+}

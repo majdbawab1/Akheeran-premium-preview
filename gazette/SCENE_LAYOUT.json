@@ -1,0 +1,1879 @@
+{
+  "template": "gazette",
+  "title": "The Love Gazette",
+  "coordinate_system": "x,y in top-left-origin 0..1 coordinates; retain source aspect ratio. Rectangles are x,y,width,height. Scene coordinates and asset-local coordinates are distinct.",
+  "backdrop_portrait_reference": [
+    1080,
+    1920
+  ],
+  "recommended_layer_order": {
+    "opening": [
+      {
+        "id": "G01",
+        "z": 0,
+        "file": "assets/opening_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G07",
+        "z": 0,
+        "file": "assets/newspaper_frontpage_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G02",
+        "z": 10,
+        "file": "assets/newspaper_folded_tied.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G03",
+        "z": 10,
+        "file": "assets/newspaper_folded_untied.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G04",
+        "z": 10,
+        "file": "assets/newspaper_half_open.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G05",
+        "z": 10,
+        "file": "assets/newspaper_fully_open.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G06",
+        "z": 10,
+        "file": "assets/black_ribbon.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G08",
+        "z": 10,
+        "file": "assets/editorial_header_ornament.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      },
+      {
+        "id": "G09",
+        "z": 10,
+        "file": "assets/editorial_divider.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.92,
+          "suggested_center": [
+            0.5,
+            0.5
+          ],
+          "same_placement_for_matched_states": true
+        }
+      }
+    ],
+    "countdown": [
+      {
+        "id": "G10",
+        "z": 10,
+        "file": "assets/countdown_flipclock_housing.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G11",
+        "z": 10,
+        "file": "assets/countdown_flip_tile.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G12",
+        "z": 10,
+        "file": "assets/countdown_clock_detail.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      }
+    ],
+    "story": [
+      {
+        "id": "G13",
+        "z": 0,
+        "file": "assets/story_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G17",
+        "z": 10,
+        "file": "assets/vintage_photo_corner.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G18",
+        "z": 10,
+        "file": "assets/editorial_paper_torn_edge.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G19",
+        "z": 10,
+        "file": "assets/editorial_ink_flourish.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G14",
+        "z": 30,
+        "file": "assets/newspaper_photo_frame_portrait.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      },
+      {
+        "id": "G15",
+        "z": 30,
+        "file": "assets/newspaper_photo_frame_landscape.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      },
+      {
+        "id": "G16",
+        "z": 30,
+        "file": "assets/newspaper_photo_frame_square.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.76,
+          "suggested_center": [
+            0.5,
+            0.48
+          ]
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "id": "G20",
+        "z": 0,
+        "file": "assets/schedule_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G21",
+        "z": 10,
+        "file": "assets/schedule_ink_pen.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G22",
+        "z": 10,
+        "file": "assets/schedule_icon_camera.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "G23",
+        "z": 10,
+        "file": "assets/schedule_icon_car.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "G24",
+        "z": 10,
+        "file": "assets/schedule_icon_rings.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "G25",
+        "z": 10,
+        "file": "assets/schedule_icon_dinner.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "G26",
+        "z": 10,
+        "file": "assets/schedule_icon_cake.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      },
+      {
+        "id": "G27",
+        "z": 10,
+        "file": "assets/schedule_icon_music.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.14,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "repeat_at_live_event_rows": true
+        }
+      }
+    ],
+    "fashion": [
+      {
+        "id": "G28",
+        "z": 0,
+        "file": "assets/fashion_editorial_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G29",
+        "z": 10,
+        "file": "assets/fashion_display_platform.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.76
+          ],
+          "anchor_on_asset": [
+            0.5,
+            0.4
+          ]
+        }
+      },
+      {
+        "id": "G30",
+        "z": 10,
+        "file": "assets/fabric_black_clip.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G31",
+        "z": 10,
+        "file": "assets/fabric_neutral_sample.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    ],
+    "venue": [
+      {
+        "id": "G32",
+        "z": 0,
+        "file": "assets/venue_engraved_map.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      },
+      {
+        "id": "G33",
+        "z": 10,
+        "file": "assets/venue_engraved_building.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      },
+      {
+        "id": "G34",
+        "z": 20,
+        "file": "assets/venue_ink_pin.png",
+        "placement": {
+          "fit": "contain",
+          "uses_venue_path": true,
+          "coordinate_source": "VENUE_PATH.json"
+        }
+      }
+    ],
+    "rsvp": [
+      {
+        "id": "G35",
+        "z": 0,
+        "file": "assets/rsvp_bg.jpg",
+        "placement": {
+          "fit": "cover",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G36",
+        "z": 10,
+        "file": "assets/rsvp_accept_ticket.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.75,
+          "suggested_center": [
+            0.5,
+            0.45
+          ]
+        }
+      },
+      {
+        "id": "G37",
+        "z": 10,
+        "file": "assets/rsvp_decline_ticket.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.75,
+          "suggested_center": [
+            0.5,
+            0.61
+          ]
+        }
+      },
+      {
+        "id": "G38",
+        "z": 10,
+        "file": "assets/rsvp_envelope_back.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G41",
+        "z": 10,
+        "file": "assets/rsvp_gold_stamp.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G42",
+        "z": 10,
+        "file": "assets/paper_confetti_strip.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G43",
+        "z": 10,
+        "file": "assets/black_confetti_strip.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.15,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G40",
+        "z": 20,
+        "file": "assets/rsvp_press_card.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      },
+      {
+        "id": "G39",
+        "z": 30,
+        "file": "assets/rsvp_envelope_front.png",
+        "placement": {
+          "fit": "contain",
+          "width_fraction_of_stage": 0.78,
+          "suggested_center": [
+            0.5,
+            0.54
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "G44",
+        "z": 0,
+        "file": "assets/video_gazette_start.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      {
+        "id": "G45",
+        "z": 0,
+        "file": "assets/video_gazette_end.png",
+        "placement": {
+          "fit": "contain",
+          "rect_norm_xywh": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "black": "#000000",
+          "suggested_center": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    ]
+  },
+  "state_machines": {
+    "opening": {
+      "states": [
+        "G02",
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "live_type_over": "G07"
+    },
+    "countdown": {
+      "housing": "G10",
+      "tile": "G11",
+      "slots": 4
+    },
+    "story": {
+      "photo_layer_z": 20,
+      "cutout_layer_z": 30
+    },
+    "schedule": {
+      "marker": "G21"
+    },
+    "fashion": {
+      "platform": "G29"
+    },
+    "venue": {
+      "layers": [
+        "G32",
+        "G33",
+        "G34"
+      ]
+    },
+    "rsvp": {
+      "reveal_layers": [
+        "G38",
+        "G40",
+        "G39"
+      ]
+    }
+  },
+  "video_reference_pairs": [
+    {
+      "pair": "gazette",
+      "start": "G44",
+      "end": "G45",
+      "static_start": "G02",
+      "static_end": "G05",
+      "resting_overlay": "G06",
+      "origin": "center fold on the main sheet",
+      "notes": "Overhead; on the final static beat retain the ribbon at its end-frame placement beside the unfolded sheet before blending to the full editorial backdrop.",
+      "start_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 0,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_gazette_start.png",
+        "static_asset": "newspaper_folded_tied.png"
+      },
+      "end_alignment": {
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "artwork_transform": "identity x=0 y=0 scale=1",
+        "reference_anchor_match": true,
+        "pixels_differing_more_than_2_values_vs_static_on_black": 21882,
+        "foreground_pixels_differing_more_than_2_values": 0,
+        "asset": "video_gazette_end.png",
+        "static_asset": "newspaper_fully_open.png"
+      }
+    }
+  ],
+  "recorded_alignment": {
+    "Opening registration QA.json": {
+      "G01": {
+        "filename": "opening_bg.jpg",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "alpha": false,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Vertical 9:16 full frame photograph scanned premium antique ivory cotton paper desktop surface, #F1EBDD palette. An entirely blank material, very subtle real cotton fibres and warm natural weathering, consistent luxury archival wedding newspaper; calm light diffuse from upper left, visual weight delicately toward corners, no halo. No separate sheet boundary, folds, props, marks, layout lines, lettering or symbols; all center very quiet and almost evenly lit. Gentle not heavily grungy. Cover the full frame. This photo is the stationary desktop background for independent top-down newspaper overlays.",
+        "dynamic_text_safe_area_normalized_xywh": [
+          0.12,
+          0.12,
+          0.76,
+          0.76
+        ]
+      },
+      "G02": {
+        "filename": "newspaper_folded_tied.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated tangible premium folded luxury antique ivory newspaper bundle, folded into a neat quarter-width rectangular folded broadsheet; tied with thin near-black cotton ribbon, a small elegantly understated knot bow centered. Perfectly orthographic directly overhead, straight edges aligned with canvas, no camera tilt. A slightly irregular physical paper edge, stacked paper layers and delicate warm ivory real cotton fibre. Two very faint hairline letterpress column rules near outer edges only. ABSOLUTELY NO text or markings, no numbers or faux newspaper type anywhere. Main surface entirely blank. The exact central physical 4:5 portrait packet occupies about 60% of width and height, leaving enough canvas for later unfolding. Entire object with generous clear margin, straight, symmetrical but not perfect vector. Luxury editorial stationary, natural subtle diffuse light from top left, ink #171717, ivory #F1EBDD. Transparent alpha background, no shadow outside object, no floor, hands or separate object; clean cutout, no halo. Single separate asset, portrait 4:5 canvas.",
+        "registration": {
+          "asset": "newspaper_folded_tied.png",
+          "registered_canvas_px": [
+            2048,
+            2048
+          ],
+          "normalized_fixed_right_edge_x": 0.80078125,
+          "normalized_reference_top_y": 0.2587890625,
+          "reference_leaf_height_px": 982,
+          "measured_crease_x_normalized": 0.4459950972576531,
+          "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+        },
+        "visible_bounds_normalized_xywh": [
+          0.44580078125,
+          0.25927734375,
+          0.3544921875,
+          0.4794921875
+        ],
+        "match_refs": [
+          "G03",
+          "G04",
+          "G05",
+          "G44",
+          "G45"
+        ]
+      },
+      "G03": {
+        "filename": "newspaper_folded_untied.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Edit only the ribbon out of the exact reference image, preserving newspaper silhouette, warm cotton paper color, paper edge shape, shadows internal to paper, scale and absolute position. Fill removed thin black bands and knot with the continuous original blank ivory paper fibers. Preserve original faint column hairlines. Perfect directly overhead, alpha transparent outside with no external shadow. Same portrait 4:5 framing and newspaper position, blank with no lettering, no marks. No other artifact.",
+        "registration": {
+          "asset": "newspaper_folded_untied.png",
+          "registered_canvas_px": [
+            2048,
+            2048
+          ],
+          "normalized_fixed_right_edge_x": 0.80078125,
+          "normalized_reference_top_y": 0.2587890625,
+          "reference_leaf_height_px": 982,
+          "measured_crease_x_normalized": 0.4459950972576531,
+          "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+        },
+        "visible_bounds_normalized_xywh": [
+          0.4453125,
+          0.25830078125,
+          0.35595703125,
+          0.48046875
+        ],
+        "match_refs": [
+          "G02",
+          "G04",
+          "G05",
+          "G44",
+          "G45"
+        ]
+      },
+      "G04": {
+        "filename": "newspaper_half_open.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Matching half-unfolded state of exactly this real blank antique ivory newspaper. Orthographic directly overhead, no tilt, same warm ivory cotton paper texture, deckle and fibre, same soft diffuse top-left light. The reference folded packet is the RIGHT-HAND leaf; keep it lying flat and positioned as the right half. Its top, right and bottom paper edges should remain the same paper stock and contour from the reference. A matching LEFT-HAND leaf is partway unfolded toward the left, turned about 45 degrees from the flat plane over the original binding/fold, foreshortened so about 60 percent or less of its full width is visible. Its long paper fold is visibly connected physically to the right leaf. Both leaves are totally blank, no text, no lines of writing, no numbers, no logo. Naturally accurate tactile newsprint fold, premium commercial product stylized overhead photograph, no table or surroundings, outside completely alpha transparent, no external shadows. Do not add ribbon. Show all corners and entire object, considerable room outside. Centered on an approximately square transparent canvas.",
+        "registration": {
+          "asset": "newspaper_half_open.png",
+          "registered_canvas_px": [
+            2048,
+            2048
+          ],
+          "normalized_fixed_right_edge_x": 0.80078125,
+          "normalized_reference_top_y": 0.2587890625,
+          "reference_leaf_height_px": 982,
+          "measured_crease_x_normalized": 0.4242392511992099,
+          "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+        },
+        "visible_bounds_normalized_xywh": [
+          0.2265625,
+          0.21826171875,
+          0.57421875,
+          0.56591796875
+        ],
+        "match_refs": [
+          "G02",
+          "G03",
+          "G05",
+          "G44",
+          "G45"
+        ]
+      },
+      "G05": {
+        "filename": "newspaper_fully_open.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Matching fully unfolded state of this exact paper newspaper, as the final frame of a continuity sequence. Two flat exactly equal leaves in a single open blank warm ivory newspaper, not a bound book, visible shallow central vertical paper crease. Paper stock, fine texture and elegantly layered deckle edges should match the attached half-open editorial reference. Exact overhead, same soft top-left light direction, real matte cotton newsprint and subtly rounded folds. Right leaf remains a matching right half; extend the previously lifted left leaf completely outward, flat. The horizontal full spread shape naturally about 1.50:1. Entire object visible fully with transparent margin on all sides; absolutely no floor, table, windows, external shadows, hands, backgrounds or more objects. ABSOLUTELY BLANK IVORY PAGES, no printed text or symbols or columns, no ribbon. Authentic luxury stationery tangible antique paper material. One separate asset only.",
+        "registration": {
+          "asset": "newspaper_fully_open.png",
+          "registered_canvas_px": [
+            2048,
+            2048
+          ],
+          "normalized_fixed_right_edge_x": 0.80078125,
+          "normalized_reference_top_y": 0.2587890625,
+          "reference_leaf_height_px": 982,
+          "measured_crease_x_normalized": 0.4280054102606952,
+          "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+        },
+        "visible_bounds_normalized_xywh": [
+          0.05615234375,
+          0.25927734375,
+          0.74462890625,
+          0.47900390625
+        ],
+        "match_refs": [
+          "G02",
+          "G03",
+          "G04",
+          "G44",
+          "G45"
+        ],
+        "blank_leaf_safe_areas_normalized_xywh": [
+          [
+            0.105,
+            0.305,
+            0.28,
+            0.38
+          ],
+          [
+            0.46,
+            0.305,
+            0.28,
+            0.38
+          ]
+        ]
+      },
+      "G06": {
+        "filename": "black_ribbon.png",
+        "dimensions": [
+          1774,
+          887
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Single isolated real black cotton ribbon bow used to tie the ivory newspaper in the reference. Match its thin 1 cm flat woven cotton ribbon, charcoal-black #171717, two irregular small loops, loose subtly curved tails. No paper, no wrapped newspaper, no strings other than this one piece of ribbon. Directly overhead, authentic fine matte weave and natural shadows only in the folds. Tails drape left and right and entire bow visible with transparent alpha margin. No cast shadow onto a floor, no text or surroundings. One object only.",
+        "visible_bounds_normalized_xywh": [
+          0.17643742953776775,
+          0.08680947012401354,
+          0.6544532130777903,
+          0.859075535512965
+        ]
+      },
+      "G07": {
+        "filename": "newspaper_frontpage_bg.jpg",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "alpha": false,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One high-res 9:16 portrait front-page stationery base, edge to edge premium antique ivory cotton newspaper paper (#F1EBDD). Overhead and completely flat. Fine gently warm fibers, tiny genuine letterpress impressions. Tiny muted ink printed editorial RULES only: a pair of fine horizontal lines near y=17%, a very faint thin lower three-column line structure in the bottom quarter framing three blank columns, outer lines 8% in from edges. The main center and upper heading area stay empty. No printed characters, simulated text lines, names, titles, insignia, stains or photography. Luxurious minimalist fashion editorial identity. No outer edge of paper visible, no desk or objects; raw stationery plate printed with rules only.",
+        "dynamic_text_safe_area_normalized_xywh": [
+          0.13,
+          0.2,
+          0.74,
+          0.53
+        ]
+      },
+      "G08": {
+        "filename": "editorial_header_ornament.png",
+        "dimensions": [
+          1024,
+          154
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated low and very wide antique black woodcut ink masthead ornament with an understated center engraved open-petal rosette and symmetrical vine flourishes stretching sideways, inspired by a 1900 fine press newspaper heading ornament. Delicate ink #171717 but clear mobile visual silhouette; real scanned printed letterpress graphics all on transparent alpha with no white, paper or cast shadow. No text, letters, numbers, ribbon from the reference, frames, crest, monograms, or icon labels. Flat true front-on scan. Extra wide such that artwork's native visual shape around 5:1, clear transparent margins around complete ornament. One ornament alone.",
+        "visible_bounds_normalized_xywh": [
+          0.01953125,
+          0.12987012987012986,
+          0.9609375,
+          0.7402597402597403
+        ]
+      },
+      "G09": {
+        "filename": "editorial_divider.png",
+        "dimensions": [
+          1024,
+          76
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One very thin black letterpress engraved horizontal divider, a hairline double rule 7:1 visual aspect with tiny minimal French ornamental 2-leaf terminals. Solid ink color #171717 with very slight archival edge texture. An isolated authentic old luxury newspaper typographic ornament blank of all text, much more restrained than masthead. Perfectly flat front-on scan, transparent alpha outside ink, no paper background and no halos. One standalone horizontal line with integrated ornamental terminals, not multiple variants.",
+        "visible_bounds_normalized_xywh": [
+          0.0205078125,
+          0.27631578947368424,
+          0.9599609375,
+          0.4473684210526316
+        ]
+      },
+      "G10": {
+        "filename": "countdown_flipclock_housing.png",
+        "dimensions": [
+          2048,
+          683
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Single luxury real antique mechanical flip-clock counters housing, very wide horizontal tabletop front face, straight-on and square to camera, no perspective tilt. Four equal upright rectangular display apertures arranged in ONE straight horizontal row with subtle large gaps. All four windows are physically open to genuine transparency, no tiles, no digits or letters. Housing outer material satin ink-black Bakelite #171717 and restrained hairline champagne antique brass #A88D64 pinstipe frame, professionally photographed. Narrow trim margin, subtle deep case edge, delicate mechanical craftsmanship. Balanced visual 4:1 shape, clear margin outside, opaque housing with genuinely transparent exterior AND transparent four inner holes. No feet, branding, text, gear props, floors, shadows outside or glow. One real object isolated.",
+        "visible_bounds_normalized_xywh": [
+          0.01611328125,
+          0.14202049780380674,
+          0.96826171875,
+          0.7101024890190337
+        ],
+        "timer_apertures_normalized_xywh": [
+          [
+            0.08935546875,
+            0.30600292825768666,
+            0.15234375,
+            0.3762811127379209
+          ],
+          [
+            0.3134765625,
+            0.30600292825768666,
+            0.15087890625,
+            0.37774524158125916
+          ],
+          [
+            0.53564453125,
+            0.30600292825768666,
+            0.15087890625,
+            0.37774524158125916
+          ],
+          [
+            0.75830078125,
+            0.30600292825768666,
+            0.15283203125,
+            0.37920937042459735
+          ]
+        ],
+        "timer_layer_order": [
+          "background",
+          "G11 repeat and countdown values",
+          "G10 housing"
+        ],
+        "four_timer_text_safe_areas_normalized_xywh": [
+          [
+            0.10763671875,
+            0.35115666178623717,
+            0.11578125,
+            0.2859736456808199
+          ],
+          [
+            0.33158203125,
+            0.3513323572474378,
+            0.11466796875,
+            0.287086383601757
+          ],
+          [
+            0.55375,
+            0.3513323572474378,
+            0.11466796875,
+            0.287086383601757
+          ],
+          [
+            0.776640625,
+            0.35150805270863833,
+            0.11615234375,
+            0.288199121522694
+          ]
+        ]
+      },
+      "G11": {
+        "filename": "countdown_flip_tile.png",
+        "dimensions": [
+          1024,
+          745
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated blank split-flap tile for the four-window vintage mechanical clock reference. Look at ONE horizontal rectangular display opening in the reference; the actual tile blank must be a WIDE landscape horizontal rectangle with approximately 1.21:1 width to height, not portrait. Use wide landscape composition. Softly lit black satin BakeLite #171717 with a thin black hinge seam exactly horizontally across middle. No digits, symbols, windows, frame, backdrop, shadows outside, rounded display housing or additional objects. Genuine alpha outside. One physical tile to sit behind one of the reference clock's holes. Straight-on orthographic front photograph; show the whole blank plate.",
+        "visible_bounds_normalized_xywh": [
+          0.01953125,
+          0.026845637583892617,
+          0.9609375,
+          0.9463087248322147
+        ],
+        "fit": "Place tile behind each window, uniformly scale to cover the opening; align split seam with aperture vertical midpoint. Do not scale width and height independently."
+      },
+      "G12": {
+        "filename": "countdown_clock_detail.png",
+        "dimensions": [
+          900,
+          886
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated small antique brass mechanical flip-clock winding gear detail, realistic professionally photographed. A simple sculptural two-tier antique brass cog with visible fine machining and restrained muted gold #A88D64, small center aperture, not steampunk, no gears behind it, no marks. Soft diffuse light consistent with ivory and black newspaper collection. Genuine transparent exterior background and any holes, no dropped shadow, no text, no props, no branding. One gear only.",
+        "visible_bounds_normalized_xywh": [
+          0.02,
+          0.019187358916478554,
+          0.96,
+          0.9604966139954854
+        ]
+      },
+      "G13": {
+        "filename": "story_bg.jpg",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "alpha": false,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Full-frame vertical 9:16 antique ivory cotton newspaper paper professionally scanned, coordinated with the reference's muted cream material. Quiet storytelling scene background with a very faint aged engraved horizontal fine border rule high and low, centered untouched blank area at least 82 percent wide. Tissue-fine cotton paper grain, neutral warm parchment color #F1EBDD, understated editorial look. No type, no simulated text, no outlines around pictures, no objects, no dark burned corners, no illustration. Full bleed minimal surface.",
+        "dynamic_text_safe_area_normalized_xywh": [
+          0.12,
+          0.12,
+          0.76,
+          0.76
+        ]
+      },
+      "G14": {
+        "filename": "newspaper_photo_frame_portrait.png",
+        "dimensions": [
+          1536,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One real isolated vintage newspaper editorial PHOTOGRAPH FRAME in portrait overall shape 3:4, straight-on overhead. Exact centered portrait rectangular photo aperture cut all the way through the stock, fully transparent PNG alpha. Thin matte ivory cotton paper mat with restrained black double engraved perimeter hairline. Professional print finishing, very slight paper edge thickness. The unmarked frame only, transparent exterior AND completely see-through aperture, no card, sample photo, reflection, background, caption, letters, symbols, shadow beyond the frame, perspective tilt or additional objects. Entire frame visible with a small buffer.",
+        "visible_bounds_normalized_xywh": [
+          0.041666666666666664,
+          0.04150390625,
+          0.91796875,
+          0.91796875
+        ],
+        "photo_opening_normalized_xywh": [
+          0.12109375,
+          0.10888671875,
+          0.7552083333333334,
+          0.787109375
+        ],
+        "fit": "Place object-fit: cover photo entirely beneath frame; rectangular bounds are exclusive. Keep imported photograph layer independently editable."
+      },
+      "G15": {
+        "filename": "newspaper_photo_frame_landscape.png",
+        "dimensions": [
+          2048,
+          1536
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One landscape 4:3 matching real paper-cut newspaper editorial photograph MAT FRAME. Match reference's exact ivory cotton stock, near-black restrained fine double hairlines and the ratio of frame borders to paper thickness. Wide landscape rectangular photo opening all the way through, genuinely transparent. Keep entire rectilinear frame straight-on, no tilt, no text, empty clean aperture and genuine alpha outside, no photo, no graphic interface, no physical desk, glare, shadows outside or additional objects.",
+        "visible_bounds_normalized_xywh": [
+          0.02099609375,
+          0.043619791666666664,
+          0.95849609375,
+          0.9108072916666666
+        ],
+        "photo_opening_normalized_xywh": [
+          0.08203125,
+          0.13671875,
+          0.8349609375,
+          0.7259114583333334
+        ],
+        "fit": "Place object-fit: cover photo entirely beneath frame; rectangular bounds are exclusive. Keep imported photograph layer independently editable."
+      },
+      "G16": {
+        "filename": "newspaper_photo_frame_square.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One square 1:1 matching real handmade paper-cut newspaper editorial photo frame. Match the attached reference's precise ivory cotton paper grain, double thin near-black hairlines, delicate archival straight-on edge. A perfectly square photo opening visibly cut through the middle, genuine transparent hole, all exterior also transparent. Whole isolated frame visible with small gutters, no text or letters, no inserted photo, no backdrop, no outside shadows, no sheen or glazing. One only.",
+        "visible_bounds_normalized_xywh": [
+          0.03662109375,
+          0.03271484375,
+          0.927734375,
+          0.9306640625
+        ],
+        "photo_opening_normalized_xywh": [
+          0.1259765625,
+          0.1279296875,
+          0.748046875,
+          0.74609375
+        ],
+        "fit": "Place object-fit: cover photo entirely beneath frame; rectangular bounds are exclusive. Keep imported photograph layer independently editable."
+      },
+      "G17": {
+        "filename": "vintage_photo_corner.png",
+        "dimensions": [
+          900,
+          889
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated realistic black cardstock vintage photographic album corner mount, a small exact right-angle triangle with fine pressed bevel and slightly raised folded paper lip to hold a photograph. Front-on overhead, embossed ink-black cotton paper fiber, luxury archival wedding newspaper style. Camera angle and natural warm soft lighting like old stationery product photography. Fully cut out on genuine alpha, no photograph, no hands, no paper backing, no shadows outside, no text. One unit not a set.",
+        "visible_bounds_normalized_xywh": [
+          0.02,
+          0.020247469066366704,
+          0.96,
+          0.9595050618672666
+        ]
+      },
+      "G18": {
+        "filename": "editorial_paper_torn_edge.png",
+        "dimensions": [
+          2048,
+          683
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One wide horizontally extending realistic torn antique ivory cotton-paper transition edge, front-on flatlay on transparent alpha canvas. The one sheet surface remains solid opaque ivory from the torn edge down to the bottom, and its uneven fine natural cotton fibre edge runs horizontally across the full canvas. Above the tear is completely transparent. Tailor to use as an editorial scene-transition overlay; gentle ridges and rare missing fibers, no stain, printed markings, words or other objects. Same #F1EBDD high-end newspaper material in provided source, no drop shadow outside. Very wide short banner, edge must continue beyond left and right boundaries.",
+        "visible_bounds_normalized_xywh": [
+          0.0,
+          0.4172767203513909,
+          1.0,
+          0.582723279648609
+        ]
+      },
+      "G19": {
+        "filename": "editorial_ink_flourish.png",
+        "dimensions": [
+          1024,
+          164
+        ],
+        "alpha": true,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "One isolated elegant Victorian letterpress black ink flourish, flowing finely controlled carved black curves, a restrained feathery branch-like tail and no letters whatsoever, like subtle finishing punctuation for a quality printed newspaper without actually resembling a character. Planar direct transparent scan. #171717, no paper layer, no background shadow, no texture outside the graphic. Fine graphic designer ornamental spacer, elegant not overly illustrated. Single standalone flourish only.",
+        "visible_bounds_normalized_xywh": [
+          0.01953125,
+          0.12195121951219512,
+          0.9609375,
+          0.7560975609756098
+        ]
+      },
+      "G44": {
+        "filename": "video_gazette_start.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": false,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Derived technical endpoint on exact black by compositing source assets; see registration.",
+        "registration": {
+          "asset": "video_gazette_start.png",
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "background": "#000000 solid RGB, no outside shadow",
+          "static_source": "newspaper_folded_tied.png",
+          "static_alignment": "Exact source pixels at 0,0; do not object-fit layers separately."
+        }
+      },
+      "G45": {
+        "filename": "video_gazette_end.png",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "alpha": false,
+        "inspection": "Visually checked on contrast matte; artwork generated individually, no readable text.",
+        "prompt": "Derived technical endpoint on exact black by compositing source assets; see registration.",
+        "registration": {
+          "asset": "video_gazette_end.png",
+          "canvas_px": [
+            2048,
+            2048
+          ],
+          "background": "#000000 solid RGB, no outside shadow",
+          "static_source": "newspaper_fully_open.png",
+          "static_alignment": "Exact source pixels at 0,0; do not object-fit layers separately.",
+          "additional_static_overlay": {
+            "asset": "black_ribbon.png",
+            "native_crop_px_lrbt_exclusive": [
+              313,
+              76,
+              1475,
+              840
+            ],
+            "normalized_xywh": [
+              0.6103515625,
+              0.76904296875,
+              0.16357421875,
+              0.107421875
+            ],
+            "continuity": "Render the same bow overlay in the first static continuation frame; fade out only after the handoff."
+          }
+        }
+      }
+    },
+    "Scene registration QA.json": {
+      "schema": "gazette-scenes QA metadata v1",
+      "assets": {
+        "G20": {
+          "filename": "schedule_bg.jpg",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "has_real_alpha": false,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Full screen 9:16 vertical macro scan/photo of clean antique ivory #F1EBDD cotton-rag newsprint used by a luxury vintage wedding gazette, flush camera, seamless square-on plane of paper, subtle tactile fibrous matte material with very thin blackletterpress double rule at extreme side edges, no rectangles, no text, no ornaments, stable neutral soft light, empty central 90% for live ages. Not orange, stained or grungy, no wrinkles or shadows. No objects. One flat physical paper image.",
+          "text_safe_area": [
+            0.08,
+            0.16,
+            0.84,
+            0.68
+          ]
+        },
+        "G21": {
+          "filename": "schedule_ink_pen.png",
+          "dimensions": [
+            867,
+            1300
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One isolated true macro studio photograph of authentic luxury vintage black lacquer fountain pen uncapped, with an antique gold fountain nib, nib pointing downward, long straight graceful silhouette and fine metal and lacquer details. No cap, hand, writing, decoration, ink puddles, engraving text or watermark. Transparent all around, no shadow outside, perfectly front-on product camera.",
+          "normalized_nib_anchor": [
+            0.5,
+            0.985
+          ]
+        },
+        "G22": {
+          "filename": "schedule_icon_camera.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of a period compact analog camera, one round lens from the front. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G23",
+            "G24",
+            "G25",
+            "G26",
+            "G27"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G23": {
+          "filename": "schedule_icon_car.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of side view of an elegant vintage wedding saloon car. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G22",
+            "G24",
+            "G25",
+            "G26",
+            "G27"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G24": {
+          "filename": "schedule_icon_rings.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of two clean interlocking plain wedding bands. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G22",
+            "G23",
+            "G25",
+            "G26",
+            "G27"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G25": {
+          "filename": "schedule_icon_dinner.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of a fine dining empty plate framed by a fork and a knife. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G22",
+            "G23",
+            "G24",
+            "G26",
+            "G27"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G26": {
+          "filename": "schedule_icon_cake.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of an elegant three-tier wedding cake on a low stand. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G22",
+            "G23",
+            "G24",
+            "G25",
+            "G27"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G27": {
+          "filename": "schedule_icon_music.png",
+          "dimensions": [
+            768,
+            768
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One single isolated small PNG ornament for a luxury vintage wedding newspaper: an authentic antique letterpress engraving of a single refined pair of joined eighth notes. Ink #171717 only, slight realistic uneven ink pressed paper microtexture inside the strokes, intricate economical crosshatching of uniformly fine lines, sophisticated not cartoon, bold readable silhouette at 40 px. Centered on a 1:1 square with even unobstructed transparent margins 14% all around. No opaque paper field, no frame, no drop shadow, black ink only as if carefully separated from real letterpress proof. Keep gaps between engraving strokes transparent. No letters, text or numbers, no extra objects.",
+          "matched_assets": [
+            "G22",
+            "G23",
+            "G24",
+            "G25",
+            "G26"
+          ],
+          "recommended_normalized_width": 0.13,
+          "anchor_on_asset": [
+            0.5,
+            0.5
+          ],
+          "footprint": "640px maximum ink dimension centered on 768 square"
+        },
+        "G28": {
+          "filename": "fashion_editorial_bg.jpg",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "has_real_alpha": false,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One full-bleed vertical 9:16 antique ivory #F1EBDD high-end fashion magazine editorial background, true premium matte uncoated cotton-paper fiber scan, slightly aged tone but clean, quiet black fine engraved header and footer rules only in extreme top and bottom 13%, blank uninterrupted center for full-body figurines. Sparse quiet framing, professional macro studio photograph flat front on. No text lettering shapes numbers logo or pasted items. Elegant luxury letterpress, no vignette shadows.",
+          "text_safe_area": [
+            0.08,
+            0.16,
+            0.84,
+            0.68
+          ]
+        },
+        "G29": {
+          "filename": "fashion_display_platform.png",
+          "dimensions": [
+            1600,
+            533
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One separate photorealistic product studio cutout of a low wide physically real antique ivory matte parchment-clad rectangular display platform, clean editorial museum presentation plinth sitting low, width 5x depth in elevation. Designed for standing a row of paper fashion figurines so flat horizontal top with subtle warm ivory highlight, shown nearly dead front with a slight elevation to reveal the top; no figures or accessories or shadow outside. Real thick textured matte ivory cotten paper over a low solid stage, no shiny CGI, no printed letters, distinct full footprint, transparent exterior.",
+          "recommendation": "Stand figures with their baseline over back half of the top plane. Preserve their matched garment-mask positions."
+        },
+        "G30": {
+          "filename": "fabric_black_clip.png",
+          "dimensions": [
+            900,
+            450
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One perfectly isolated real premium black metal wide antique binder clip for holding luxury swatches on a magazine sample board. Three-dimensional spring clasp, low wide polished brushed satin black flat serrated jaws, subtle genuine hinges, front-on lens, restrained fine controlled warm light and clear physical construction. No fabric, objects, text or cast shadow. True transparent exterior and holes.",
+          "matched_assets": [
+            "G31"
+          ],
+          "recommended_anchor": "bottom center; overlap upper swatch edge"
+        },
+        "G31": {
+          "filename": "fabric_neutral_sample.png",
+          "dimensions": [
+            1400,
+            1400
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One isolated real macro top-down photograph of a neutral ivory tightly woven fine linen-cotton fabric sample, slightly restrained natural folds and tactile weave; near-square full swatch silhouette with subtly pinked cloth zigzag paper-sample edges, deliberately no clip, no shadows outside, no numbers logos or text. Neutral cream/white only, suitable for digital recoloring preserving folds; clean alpha around swatch. One swatch only.",
+          "matched_assets": [
+            "G30"
+          ],
+          "dynamic_recolor": "Tint from base luminance, preserve cloth alpha and layer clip above it."
+        },
+        "G32": {
+          "filename": "venue_engraved_map.png",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One original engraving-style garden estate map with clean winding pathway, antique ivory cotton rag paper.",
+          "matched_assets": [
+            "G33",
+            "G34"
+          ],
+          "exact_layout_file": "VENUE_PATH.json"
+        },
+        "G33": {
+          "filename": "venue_engraved_building.png",
+          "dimensions": [
+            1500,
+            1000
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Exactly one isolated classical Italian country wedding villa building with clear front central door, low plaster terrace and shallow entrance steps, by the same Victorian intaglio engraver as reference garden illustration. Two-storey Palladian late Renaissance estate, doors and roof in visible front-on slightly elevated 3/4 perspective so it can sit in the clearing on the map. Ink black #171717 line engraving, ivory #F1EBDD lightly shaded tonal planes, same aged real cotton stationery grains and dense finely crosshatched strokes. No background, landscaping, ground plane outside attached stairs, backdrop, sky, greenery, people, opaque paper rectangle, labels, text or numbers. True transparency surrounding the silhouette. Balanced compact form, entire building visible.",
+          "matched_assets": [
+            "G32"
+          ],
+          "anchor_on_asset": [
+            0.488,
+            0.9575
+          ]
+        },
+        "G34": {
+          "filename": "venue_ink_pin.png",
+          "dimensions": [
+            850,
+            850
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Single isolated genuine black enamel and muted antique-gold small location marker, an elegant classic teardrop silhouette with a true cutout small circular center. Photographed straight above, point at bottom, centered, 1:1. #171717 enamel field with #A88D64 tiny antique brass trim, understated warm natural light. Precisely defined tip and open see-through center, no flare, cast shadow, material outside body, pedestal, labels or text. True alpha.",
+          "matched_assets": [
+            "G32"
+          ],
+          "anchor_on_asset": [
+            0.489412,
+            0.892353
+          ],
+          "hole": "true alpha"
+        },
+        "G35": {
+          "filename": "rsvp_bg.jpg",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "has_real_alpha": false,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One full-bleed full-screen 9:16 portrait photograph/scan of blank antique ivory #F1EBDD luxury cotton editorial stationery, real natural premium paper fibers extremely subtle, old newspaper tactile inspiration with elegant faint engraved fine charcoal double horizontal rules close to top/bottom only, center and midstage impeccably clear and uncluttered for an RSVP card, no text, numbers, symbols, buildings, props or people. Consistent even neutral warm daylight. Authentic scanned natural matte paper, no vector gradient or digital glow.",
+          "text_safe_area": [
+            0.08,
+            0.16,
+            0.84,
+            0.68
+          ]
+        },
+        "G36": {
+          "filename": "rsvp_accept_ticket.png",
+          "dimensions": [
+            1600,
+            533
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One long horizontal luxury black letterpress admission ticket, real textured charcoal black #171717 dyed cotton stock with a neat antique-ivory #F1EBDD fine engraved double border, small authentic notch cut at corners and elegantly restrained vintage deboss, wide 4.5:1 visible silhouette. Completely blank central 76% for two to three live words. Dead straight overhead, clean full isolated object on genuine alpha, no props, typography, arrows, icon, symbols or barcode; no scene, no shadows beyond physical edge.",
+          "matched_assets": [
+            "G37"
+          ],
+          "normalized_center": [
+            0.5,
+            0.5
+          ],
+          "text_safe_area": [
+            0.13,
+            0.28,
+            0.74,
+            0.43
+          ],
+          "registration": "identical outside alpha 1600×533 common silhouette"
+        },
+        "G37": {
+          "filename": "rsvp_decline_ticket.png",
+          "dimensions": [
+            1600,
+            533
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Exact matching ivory letterpress ticket recolor edit with black border, based on G36.",
+          "matched_assets": [
+            "G36"
+          ],
+          "normalized_center": [
+            0.5,
+            0.5
+          ],
+          "text_safe_area": [
+            0.13,
+            0.28,
+            0.74,
+            0.43
+          ],
+          "registration": "identical outside alpha 1600×533 common silhouette"
+        },
+        "G38": {
+          "filename": "rsvp_envelope_back.png",
+          "dimensions": [
+            2048,
+            1365
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Single isolated authentic open an antique ivory cotton-paper envelope with elegant black cotton rag interior lining, shown dead straight perfectly overhead flat, transparent surroundings. Wide landscape overall. Clipped-point wide-open triangular flap reaches up high then wide open black-lined rectangle underneath. Lower half sealed physical front-facing IVORY cotton rectangular pocket, its upper lip defined by a delicate central V dip (paper in front ivory only below that lip); opening shows entire BLACK inner lining above the lip without paper insert. Real old luxury typographer stock, fine embossed barely-visible edge hairline, quiet warm upper-left light. Broad black lining, full envelope + flap visible, no cast shadow, no text, stamp or seal. Need physically distinct clean boundary between ivory front lip and ebony rear interior for alpha layer extraction. No other objects.",
+          "matched_assets": [
+            "G39",
+            "G40"
+          ],
+          "registration_file": "envelope_registration entry in this QA file"
+        },
+        "G39": {
+          "filename": "rsvp_envelope_front.png",
+          "dimensions": [
+            2048,
+            1365
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Physically registered foreground-pocket cut from open envelope master.",
+          "matched_assets": [
+            "G38",
+            "G40"
+          ],
+          "registration_file": "envelope_registration entry in this QA file"
+        },
+        "G40": {
+          "filename": "rsvp_press_card.png",
+          "dimensions": [
+            1750,
+            1167
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One isolated real flat antique ivory rag cotton paper message card for a luxury vintage newspaper wedding invitation, perfectly rectangular broad horizontal 3:2 proportions, entire silhouette visible and perfectly straight overhead with subtle laid paper tiny fibers, sparse fine ink #171717 letterpress paired hairlines around its margins only, no floral, no visible text numbers stamps or logo, broad blank flat center. True transparency outside paper and no cast shadow or backdrop.",
+          "matched_assets": [
+            "G38",
+            "G39"
+          ],
+          "registration_file": "envelope_registration entry in this QA file",
+          "text_safe_area": [
+            0.12,
+            0.16,
+            0.76,
+            0.68
+          ]
+        },
+        "G41": {
+          "filename": "rsvp_gold_stamp.png",
+          "dimensions": [
+            900,
+            600
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One authentic real antique muted gold A88D64 embossed round seal medallion/press stamp, softly worn matte foil, an authentic beautifully fine blank concentric ring surrounding simple abstract olive leaf engraving, head-on at bird's-eye view. Photographic macro, no readable words letters symbols numbers or glyphs, no frame beyond the stamp, one isolated medallion with genuine alpha everywhere around it."
+        },
+        "G42": {
+          "filename": "paper_confetti_strip.png",
+          "dimensions": [
+            650,
+            325
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "One small single loose curled strip of beautiful antique ivory #F1EBDD cotton paper, hand cut into a thin physical ribbon curling in a single elegant S, photoreal fine fibers and visible paper edge. Macro optical product photograph from directly above, transparent acrylic-like degree of isolation meaning genuine PNG alpha outside, nothing behind, no shadow, no ink text marks or other objects."
+        },
+        "G43": {
+          "filename": "black_confetti_strip.png",
+          "dimensions": [
+            650,
+            325
+          ],
+          "has_real_alpha": true,
+          "visual_check": "approved separately; no readable text",
+          "prompt_summary": "Exactly one isolated small softly curled strip of real ink-black #171717 cotton letterpress paper, matte not glossy, a graceful compact S curl, physically cut paper thickness and gently highlighted edges and tactile dark paper fibers, black only, authentic antique wedding gazette confetti physical photography. Entire object visible with unobstructed true transparent background; no cast shadow, text, print, logos or other objects."
+        }
+      },
+      "coordinate_format": "text_safe_area = x,y,width,height normalized to asset canvas",
+      "envelope_registration": {
+        "canvas_px": [
+          2048,
+          1365
+        ],
+        "z_order": [
+          "rsvp_envelope_back.png",
+          "rsvp_press_card.png",
+          "rsvp_envelope_front.png"
+        ],
+        "registered_canvas_center": [
+          0.5,
+          0.5
+        ],
+        "pocket_top_boundary_normalized": [
+          [
+            0.0,
+            0.539
+          ],
+          [
+            0.06,
+            0.539
+          ],
+          [
+            0.072,
+            0.541
+          ],
+          [
+            0.08,
+            0.5465
+          ],
+          [
+            0.1,
+            0.556
+          ],
+          [
+            0.2,
+            0.5912
+          ],
+          [
+            0.35,
+            0.6418
+          ],
+          [
+            0.45,
+            0.6762
+          ],
+          [
+            0.496,
+            0.6931
+          ],
+          [
+            0.5,
+            0.6945
+          ],
+          [
+            0.504,
+            0.6931
+          ],
+          [
+            0.55,
+            0.6762
+          ],
+          [
+            0.65,
+            0.6418
+          ],
+          [
+            0.8,
+            0.5905
+          ],
+          [
+            0.9,
+            0.5553
+          ],
+          [
+            0.92,
+            0.5455
+          ],
+          [
+            0.934,
+            0.5395
+          ],
+          [
+            1.0,
+            0.5395
+          ]
+        ],
+        "recommended_card_width_fraction_of_full_envelope_canvas": 0.69,
+        "card_center_x": 0.5,
+        "card_slide": [
+          0.56,
+          0.35
+        ],
+        "fit": "Use x-aligned shared canvas viewBox; center card independently and keep lower geometry behind front"
+      },
+      "checks": "24 separate inspected images; three opaque 9:16 JPGs, 21 true-alpha RGBA PNGs; matching ticket alpha, same canvas physically aligned black-lined envelope."
+    },
+    "Opening registration registration.json": {
+      "G02": {
+        "asset": "newspaper_folded_tied.png",
+        "registered_canvas_px": [
+          2048,
+          2048
+        ],
+        "normalized_fixed_right_edge_x": 0.80078125,
+        "normalized_reference_top_y": 0.2587890625,
+        "reference_leaf_height_px": 982,
+        "measured_crease_x_normalized": 0.4459950972576531,
+        "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+      },
+      "G03": {
+        "asset": "newspaper_folded_untied.png",
+        "registered_canvas_px": [
+          2048,
+          2048
+        ],
+        "normalized_fixed_right_edge_x": 0.80078125,
+        "normalized_reference_top_y": 0.2587890625,
+        "reference_leaf_height_px": 982,
+        "measured_crease_x_normalized": 0.4459950972576531,
+        "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+      },
+      "G04": {
+        "asset": "newspaper_half_open.png",
+        "registered_canvas_px": [
+          2048,
+          2048
+        ],
+        "normalized_fixed_right_edge_x": 0.80078125,
+        "normalized_reference_top_y": 0.2587890625,
+        "reference_leaf_height_px": 982,
+        "measured_crease_x_normalized": 0.4242392511992099,
+        "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+      },
+      "G05": {
+        "asset": "newspaper_fully_open.png",
+        "registered_canvas_px": [
+          2048,
+          2048
+        ],
+        "normalized_fixed_right_edge_x": 0.80078125,
+        "normalized_reference_top_y": 0.2587890625,
+        "reference_leaf_height_px": 982,
+        "measured_crease_x_normalized": 0.4280054102606952,
+        "placement_method": "Uniform proportional resize, then align stationary right edge and top; no image stretching."
+      },
+      "G44": {
+        "asset": "video_gazette_start.png",
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "background": "#000000 solid RGB, no outside shadow",
+        "static_source": "newspaper_folded_tied.png",
+        "static_alignment": "Exact source pixels at 0,0; do not object-fit layers separately."
+      },
+      "G45": {
+        "asset": "video_gazette_end.png",
+        "canvas_px": [
+          2048,
+          2048
+        ],
+        "background": "#000000 solid RGB, no outside shadow",
+        "static_source": "newspaper_fully_open.png",
+        "static_alignment": "Exact source pixels at 0,0; do not object-fit layers separately.",
+        "additional_static_overlay": {
+          "asset": "black_ribbon.png",
+          "native_crop_px_lrbt_exclusive": [
+            313,
+            76,
+            1475,
+            840
+          ],
+          "normalized_xywh": [
+            0.6103515625,
+            0.76904296875,
+            0.16357421875,
+            0.107421875
+          ],
+          "continuity": "Render the same bow overlay in the first static continuation frame; fade out only after the handoff."
+        }
+      }
+    }
+  },
+  "note": "Editorial placements are suggestions unless recorded as measured overlays. Do not position matched states independently while animating."
+}
